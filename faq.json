@@ -1,0 +1,1151 @@
+[
+ {
+  "id": "gs_what",
+  "category": "Getting started",
+  "question": "What is Zakhira?",
+  "keywords": [
+   "what is zakhira",
+   "about the app",
+   "zakhira kya hai",
+   "app kya hai",
+   "purpose"
+  ],
+  "answer": "Zakhira is a halal money companion. You record assets, loans, income, expenses, goals and giving, and the app calculates your zakat, shows charts on a dashboard and reminds you of your zakat date. It never holds or moves your money.",
+  "answer_ur": "Zakhira ek halal money companion hai. Is mein aap assets, qarz, kamai, kharch, goals aur giving likhte hain, aur app zakat ka hisaab, charts aur yaad-dihani deti hai. Ye aap ka paisa kabhi hold ya transfer nahi karti.",
+  "flag": ""
+ },
+ {
+  "id": "gs_start",
+  "category": "Getting started",
+  "question": "How do I get started?",
+  "keywords": [
+   "get started",
+   "how to start",
+   "shuru kaise",
+   "begin",
+   "first steps",
+   "kaise shuru karun"
+  ],
+  "answer": "1) Create an account. 2) Add your assets (Assets page) and any loans (Qarz page). 3) Open the Zakat page and enter today's gold and silver rates. 4) Read your result. Or press 'Load sample data' on the Dashboard to see how everything looks first.",
+  "answer_ur": "1) Account banayein. 2) Assets aur qarz likhein. 3) Zakat page par aaj ka gold aur silver ka rate daalein. 4) Nateeja dekhein. Pehle namoona dekhna ho to Dashboard par 'Load sample data' dabayein.",
+  "flag": ""
+ },
+ {
+  "id": "gs_register",
+  "category": "Getting started",
+  "question": "How do I create an account?",
+  "keywords": [
+   "create account",
+   "register",
+   "sign up",
+   "account banana",
+   "account kaise banaun",
+   "new account"
+  ],
+  "answer": "Open the 'Create account' tab, enter your name, email, a password of at least 6 characters, your fiqh and your zakat date, then press 'Create account'. You are signed in straight away.",
+  "answer_ur": "'Create account' tab kholein, naam, email, kam az kam 6 characters ka password, fiqh aur zakat ki tareekh likhein aur 'Create account' dabayein. Aap seedha andar aa jayenge.",
+  "flag": ""
+ },
+ {
+  "id": "gs_login",
+  "category": "Getting started",
+  "question": "How do I log in?",
+  "keywords": [
+   "log in",
+   "login",
+   "sign in",
+   "login kaise",
+   "dobara login"
+  ],
+  "answer": "Open the 'Log in' tab, enter your email and password, and press 'Log in'. Use the same email you registered with.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "gs_zdate",
+  "category": "Getting started",
+  "question": "What is the zakat date and what should I enter?",
+  "keywords": [
+   "zakat date",
+   "zakat ki tareekh",
+   "which date",
+   "date kya daalun",
+   "starting date"
+  ],
+  "answer": "It is the date your zakat year starts. If you are unsure, use the day you first held wealth above the nisab. The app moves it forward in 354-day lunar-year steps to find your next due date. You can change it later in Profile.",
+  "answer_ur": "Ye wo tareekh hai jis din se aap ka zakat ka saal shuru hota hai. Yaad na ho to wo din rakhein jab aap ke paas pehli baar nisab se zyada paisa aaya. App ise 354 din ke Hijri saal ke hisaab se aage barhati hai. Profile mein badal sakte hain.",
+  "flag": "scholar"
+ },
+ {
+  "id": "gs_fiqh",
+  "category": "Getting started",
+  "question": "Why does the app ask for my fiqh?",
+  "keywords": [
+   "fiqh",
+   "madhab",
+   "school of thought",
+   "maslak",
+   "mazhab"
+  ],
+  "answer": "Scholars differ on some zakat details. The app stores your fiqh so you and your scholar can keep track. At the moment all calculations use one standard method (silver nisab, 2.5%), so please confirm details with your scholar.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "gs_sample",
+  "category": "Getting started",
+  "question": "What is 'Load sample data'?",
+  "keywords": [
+   "sample data",
+   "demo data",
+   "load sample",
+   "namoona data",
+   "example data"
+  ],
+  "answer": "It fills your account with demo assets, expenses, goals, loans and giving so every chart has something to show. It appears on an empty Dashboard and in Profile. Warning: it replaces your current data, so use it only to explore.",
+  "answer_ur": "Ye aap ke account mein namoona data bhar deta hai taake charts dekhe ja saken. Ye khali Dashboard aur Profile mein hai. Khabardaar: ye aap ka maujooda data badal deta hai.",
+  "flag": ""
+ },
+ {
+  "id": "gs_menu",
+  "category": "Getting started",
+  "question": "How do I move between pages?",
+  "keywords": [
+   "menu",
+   "sidebar",
+   "navigate",
+   "pages",
+   "modules",
+   "tabs",
+   "left menu"
+  ],
+  "answer": "Use the menu on the left. It lists all pages: Dashboard, Assets, Zakat, Income & Expenses, Goals, Qarz, Invest, Giving, Seasonal, Inheritance, Reminders, Learn, Reports, Profile and Ask Zakhira. On a phone, open the sidebar with the arrow at the top left.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "gs_search",
+  "category": "Getting started",
+  "question": "How does the search box work?",
+  "keywords": [
+   "search",
+   "search box",
+   "dhoondna",
+   "find a page",
+   "kahan hai"
+  ],
+  "answer": "Type a word such as gold, hajj, loan, sip or fitrana in the sidebar search box and it tells you which page to open.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "gs_theme",
+  "category": "Getting started",
+  "question": "How do I switch dark or light mode?",
+  "keywords": [
+   "dark mode",
+   "light mode",
+   "theme",
+   "andhera",
+   "night mode",
+   "change theme"
+  ],
+  "answer": "Use the Light | Dark switch in the sidebar.",
+  "answer_ur": "Sidebar mein Light | Dark ka switch istemal karein.",
+  "flag": ""
+ },
+ {
+  "id": "gs_logout",
+  "category": "Getting started",
+  "question": "How do I log out?",
+  "keywords": [
+   "log out",
+   "logout",
+   "sign out",
+   "bahar nikalna"
+  ],
+  "answer": "Press the red 'Log out' button at the bottom of the sidebar.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "m_dash",
+  "category": "Using the modules",
+  "question": "What does the Dashboard show?",
+  "keywords": [
+   "dashboard",
+   "home",
+   "overview",
+   "tiles",
+   "charts",
+   "summary",
+   "kya dikhata hai"
+  ],
+  "answer": "The Dashboard shows five tiles (net worth, zakat due, gold and silver, saved, given), your Barakah score, a wealth donut chart, a net-worth trend, income vs expenses, an expense treemap, goal progress, upcoming dates and a daily tip.",
+  "answer_ur": "Dashboard par paanch tiles (net worth, zakat due, gold aur silver, saved, given), Barakah score, wealth ka donut chart, net worth ka trend, income aur kharch, goals, aane wali tareekhen aur roz ki tip hoti hai.",
+  "flag": ""
+ },
+ {
+  "id": "m_barakah",
+  "category": "Using the modules",
+  "question": "What is the Barakah score?",
+  "keywords": [
+   "barakah score",
+   "score",
+   "gauge",
+   "points",
+   "barakah"
+  ],
+  "answer": "A score from 0 to 100. Savings rate gives up to 40 points, zakat paid compared with zakat due gives up to 30, and average goal progress gives up to 30. It is a motivation tool, not a religious measure.",
+  "answer_ur": "Ye 0 se 100 ka score hai. Bachat se 40 tak, zakat ki adaigi se 30 tak aur goals ki progress se 30 tak number milte hain.",
+  "flag": ""
+ },
+ {
+  "id": "m_asset_add",
+  "category": "Using the modules",
+  "question": "How do I add an asset?",
+  "keywords": [
+   "add asset",
+   "asset kaise add",
+   "add cash",
+   "add bank",
+   "new asset",
+   "asset daalna"
+  ],
+  "answer": "Open Assets, choose the type (cash, bank balance, gold, silver, shares, inventory, property for trade), enter the amount, add an optional note and press 'Add asset'.",
+  "answer_ur": "Assets page kholein, type chunein, amount likhein, chahein to note likhein aur 'Add asset' dabayein.",
+  "flag": ""
+ },
+ {
+  "id": "m_gold_add",
+  "category": "Using the modules",
+  "question": "How do I add gold or silver?",
+  "keywords": [
+   "add gold",
+   "gold kaise add",
+   "sona",
+   "silver add",
+   "chandi",
+   "gold grams",
+   "gold enter"
+  ],
+  "answer": "On the Assets page choose 'Gold (grams)' or 'Silver (grams)' and enter the weight in grams, not rupees. The app multiplies by the rate you set on the Zakat page. Update the rate there so the value is current.",
+  "answer_ur": "Assets mein 'Gold (grams)' ya 'Silver (grams)' chunein aur rupay ki jagah grams likhein. App Zakat page ke rate se value nikalti hai.",
+  "flag": ""
+ },
+ {
+  "id": "m_tola",
+  "category": "Using the modules",
+  "question": "How do I convert tola to grams?",
+  "keywords": [
+   "tola",
+   "tola to gram",
+   "tola gram",
+   "11.664",
+   "tola kitne gram"
+  ],
+  "answer": "One tola is about 11.664 grams. Multiply your tola by 11.664 and enter the grams, for example 3 tola is about 35 grams.",
+  "answer_ur": "1 tola lagbhag 11.664 gram hota hai. Tola ko 11.664 se zarb dein, jaise 3 tola lagbhag 35 gram.",
+  "flag": ""
+ },
+ {
+  "id": "m_asset_fix",
+  "category": "Using the modules",
+  "question": "How do I fix or remove an asset?",
+  "keywords": [
+   "remove asset",
+   "delete asset",
+   "edit asset",
+   "galat entry",
+   "fix entry",
+   "asset hatana"
+  ],
+  "answer": "Press 'Remove' beside the entry and add it again with the correct amount. There is no edit button yet.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "m_house",
+  "category": "Using the modules",
+  "question": "Should I add my house or plot?",
+  "keywords": [
+   "house",
+   "ghar",
+   "property",
+   "plot",
+   "home",
+   "makan"
+  ],
+  "answer": "Use 'Property for trade' only for property held for sale. A home you live in is generally treated differently, so please ask your scholar about your case.",
+  "answer_ur": "'Property for trade' sirf us property ke liye hai jo bechne ke liye ho. Jis ghar mein aap rehte hain uska hukm scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "m_zakat_calc",
+  "category": "Using the modules",
+  "question": "How do I calculate my zakat?",
+  "keywords": [
+   "calculate zakat",
+   "zakat kaise nikalun",
+   "zakat nikalna",
+   "zakat calculator",
+   "how much zakat",
+   "zakat hisaab"
+  ],
+  "answer": "Add your assets and loans first. Then open the Zakat page, enter today's gold and silver rates and press 'Update rates'. The page shows net wealth, the nisab and the zakat due.",
+  "answer_ur": "Pehle assets aur qarz likhein. Phir Zakat page par aaj ka gold aur silver ka rate daal kar 'Update rates' dabayein. Page net wealth, nisab aur zakat dikha dega.",
+  "flag": ""
+ },
+ {
+  "id": "m_rates",
+  "category": "Using the modules",
+  "question": "Why do I need to enter gold and silver rates?",
+  "keywords": [
+   "rate",
+   "gold rate",
+   "silver rate",
+   "rate update",
+   "rate kyun",
+   "per gram rate"
+  ],
+  "answer": "The value of your gold and silver and the nisab both depend on the rate per gram, and the app does not fetch live rates yet. Enter the current market rate per gram on the Zakat page and press 'Update rates'. Default rates are only examples.",
+  "answer_ur": "Gold, silver ki value aur nisab dono rate par depend karte hain aur app abhi live rate nahi leti. Zakat page par aaj ka rate per gram likhein. Default rate sirf namoona hain.",
+  "flag": ""
+ },
+ {
+  "id": "m_formula",
+  "category": "Using the modules",
+  "question": "What formula does the app use for zakat?",
+  "keywords": [
+   "formula",
+   "how calculated",
+   "2.5",
+   "hisaab kaise",
+   "calculation",
+   "kaise calculate"
+  ],
+  "answer": "Net wealth = assets + loans owed to you - debts you owe. Nisab = 612.36 g of silver x silver rate. If net wealth is at least the nisab, zakat = 2.5% of net wealth, otherwise 0.",
+  "answer_ur": "Net wealth = assets + jo qarz lena hai - jo qarz dena hai. Nisab = 612.36 gram chandi x chandi ka rate. Net wealth nisab ke barabar ya zyada ho to zakat = net wealth ka 2.5%, warna 0.",
+  "flag": "scholar"
+ },
+ {
+  "id": "m_income",
+  "category": "Using the modules",
+  "question": "How do I track income and expenses?",
+  "keywords": [
+   "income",
+   "expense",
+   "budget",
+   "kharch",
+   "kamai",
+   "track spending",
+   "expenses add"
+  ],
+  "answer": "Open Income & Expenses, choose Income or Expense, pick a category, enter the amount and date and press 'Add entry'. The page shows the latest month's income, spending and savings.",
+  "answer_ur": "Income & Expenses kholein, Income ya Expense chunein, category, amount aur date likh kar 'Add entry' dabayein.",
+  "flag": ""
+ },
+ {
+  "id": "m_503020",
+  "category": "Using the modules",
+  "question": "What is the 50/30/20 chart?",
+  "keywords": [
+   "50/30/20",
+   "needs wants",
+   "50 30 20",
+   "needs and wants",
+   "budget split"
+  ],
+  "answer": "It splits your latest month into needs (food, rent, bills, transport, education, health), wants (other categories) and savings. The common guideline is about 50% needs, 30% wants and 20% savings.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "m_goals",
+  "category": "Using the modules",
+  "question": "How do I set a savings goal?",
+  "keywords": [
+   "goal",
+   "hajj",
+   "umrah",
+   "saving",
+   "bachat",
+   "target",
+   "goal kaise banaun"
+  ],
+  "answer": "Open Goals, pick a preset (Hajj, Umrah, Qurbani, emergency fund and more), enter the target and what you have saved, and press 'Add goal'. Add savings later with 'Add savings'. Entering savings only updates a record; no money moves.",
+  "answer_ur": "Goals page par preset chunein, target aur ab tak ki bachat likhein aur 'Add goal' dabayein. Baad mein 'Add savings' se paisa jorein. Isse asli paisa nahi hilta.",
+  "flag": ""
+ },
+ {
+  "id": "m_goal_monthly",
+  "category": "Using the modules",
+  "question": "How much should I save each month for a goal?",
+  "keywords": [
+   "monthly saving",
+   "months slider",
+   "mahana bachat",
+   "monthly amount",
+   "kitna bachaun"
+  ],
+  "answer": "Each goal has a 'Months to reach it' slider. The app shows (target - saved) / months as your monthly amount.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "m_qarz",
+  "category": "Using the modules",
+  "question": "How do I record a loan I gave or took?",
+  "keywords": [
+   "loan",
+   "qarz",
+   "udhaar",
+   "udhar",
+   "lend",
+   "borrow",
+   "qarz kaise likhun"
+  ],
+  "answer": "Open Qarz (Loans), type the person's name, choose 'Owed to me' (you lent) or 'I owe' (you borrowed), enter the amount and due date and press 'Add loan'. Open loans automatically change your zakat calculation.",
+  "answer_ur": "Qarz page par naam likhein, 'Owed to me' (aap ne diya) ya 'I owe' (aap ne liya) chunein, amount aur due date daal kar 'Add loan' dabayein. Open qarz zakat ke hisaab mein khud judte hain.",
+  "flag": ""
+ },
+ {
+  "id": "m_settle",
+  "category": "Using the modules",
+  "question": "What does 'Settle' do on a loan?",
+  "keywords": [
+   "settle",
+   "repaid",
+   "wapas mil gaye",
+   "loan closed",
+   "settled"
+  ],
+  "answer": "Press 'Settle' when a loan is repaid. A settled loan no longer counts in your zakat, and you can press 'Reopen' to undo it.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "m_invest",
+  "category": "Using the modules",
+  "question": "What can I do in the Invest page?",
+  "keywords": [
+   "invest",
+   "sip",
+   "growth calculator",
+   "investment",
+   "monthly investment",
+   "invest kaise"
+  ],
+  "answer": "It has three educational tools: a growth calculator (monthly amount, years, return, inflation), a comparison of gold, Islamic savings, funds and property by real return, and a quick halal screen for a company. Returns are your own assumptions. This is not financial advice. Verify before you decide.",
+  "answer_ur": "",
+  "flag": "invest"
+ },
+ {
+  "id": "m_halalscreen",
+  "category": "Using the modules",
+  "question": "How does the halal screen work?",
+  "keywords": [
+   "halal screen",
+   "halal stock",
+   "kmi",
+   "shariah screen",
+   "halal company",
+   "screen"
+  ],
+  "answer": "It checks three things: the core business is permissible, interest-bearing debt is below 37% of market capitalization, and non-permissible income is below 5%. It is a rough guide only. Check the official Shariah-compliant list or your fund's Shariah board.",
+  "answer_ur": "",
+  "flag": "invest"
+ },
+ {
+  "id": "m_real",
+  "category": "Using the modules",
+  "question": "What is real return?",
+  "keywords": [
+   "real return",
+   "inflation",
+   "mehngai",
+   "after inflation",
+   "real value"
+  ],
+  "answer": "Real return is your return minus inflation. A 12% return with 8% inflation is about 4% real growth in buying power.",
+  "answer_ur": "Real return matlab munafa minus mehngai. 12% munafa aur 8% mehngai ka matlab lagbhag 4% asal izafa.",
+  "flag": "invest"
+ },
+ {
+  "id": "m_giving",
+  "category": "Using the modules",
+  "question": "How do I record sadaqah or zakat I gave?",
+  "keywords": [
+   "giving",
+   "sadaqah",
+   "donation",
+   "charity",
+   "fidya",
+   "kaffara",
+   "record giving",
+   "sadqa"
+  ],
+  "answer": "Open Giving, choose the type (Zakat, Sadaqah, Fidya, Kaffara or Fitrana), enter the amount and who you gave to, and press 'Save record'. Only records of type Zakat count toward 'zakat paid'.",
+  "answer_ur": "Giving page par type, amount aur 'Given to' likh kar 'Save record' dabayein. Sirf 'Zakat' type zakat ki ada mein judta hai.",
+  "flag": ""
+ },
+ {
+  "id": "m_export",
+  "category": "Using the modules",
+  "question": "Can I export my giving records?",
+  "keywords": [
+   "export",
+   "csv",
+   "download giving",
+   "giving download",
+   "excel"
+  ],
+  "answer": "Yes. On the Giving page press 'Export CSV'. The Reports page also lets you download a summary report and, if you have entries, an income and expense CSV.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "m_fitrana",
+  "category": "Using the modules",
+  "question": "How do I calculate fitrana?",
+  "keywords": [
+   "fitrana",
+   "fitra",
+   "sadaqa fitr",
+   "fitrana kitna",
+   "fitr"
+  ],
+  "answer": "Open Seasonal, then the Fitrana tab. Enter the number of family members and the per-person amount announced this year. The total is people x amount.",
+  "answer_ur": "Seasonal page ke Fitrana tab mein afraad ki tadad aur is saal ka elaan shuda rate likhein. Total = afraad x rate.",
+  "flag": "scholar"
+ },
+ {
+  "id": "m_qurbani",
+  "category": "Using the modules",
+  "question": "How do I plan Qurbani savings?",
+  "keywords": [
+   "qurbani",
+   "bakra",
+   "eid ul adha",
+   "cow share",
+   "qurbani saving",
+   "qurbani plan"
+  ],
+  "answer": "Open Seasonal, then 'Qurbani saving'. Enter the animal price and pick goat/sheep (full price) or cow/camel (one of seven shares). Choose months until Eid and the app shows the monthly saving.",
+  "answer_ur": "Seasonal ke 'Qurbani saving' tab mein janwar ki qeemat likhein, bakra ya gaye ka hissa (1/7) chunein aur Eid tak ke mahine chunein.",
+  "flag": ""
+ },
+ {
+  "id": "m_inherit",
+  "category": "Using the modules",
+  "question": "How do I use the Inheritance page?",
+  "keywords": [
+   "inheritance",
+   "wirasat",
+   "faraid",
+   "will",
+   "virasat",
+   "inheritance calculator",
+   "jaidaad"
+  ],
+  "answer": "Enter the net estate after debts and funeral costs, choose the sex of the deceased and tick the surviving spouse, father and mother, and enter the number of sons and daughters. The page lists each share. It is simplified, so please confirm with a scholar.",
+  "answer_ur": "Debts aur kafan dafan ke baad ki jaidaad likhein, marne wale ki jins chunein aur biwi/shohar, walid, walida aur bete betiyon ki tadad likhein. Ye asaan andaaza hai, scholar se tasdeeq karein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "m_inherit_limits",
+  "category": "Using the modules",
+  "question": "What does the Inheritance calculator not cover?",
+  "keywords": [
+   "siblings",
+   "brother",
+   "sister",
+   "grandparents",
+   "not covered",
+   "dada",
+   "dadi",
+   "bhai behan"
+  ],
+  "answer": "It covers only spouse, parents, sons and daughters. Siblings, grandparents and other relatives are not included, and complex cases need a scholar.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "m_rem",
+  "category": "Using the modules",
+  "question": "How do reminders work?",
+  "keywords": [
+   "reminder",
+   "yaad",
+   "reminders",
+   "remind me",
+   "yaad dihani"
+  ],
+  "answer": "Open Reminders, type the task, pick a date and press 'Add reminder'. The zakat date is always shown at the top. Press 'Done' when finished. Reminders show inside the app only; there are no phone notifications yet.",
+  "answer_ur": "Reminders page par kaam aur tareekh likh kar 'Add reminder' dabayein. Zakat ki tareekh hamesha upar hoti hai. Abhi phone notification nahi aate.",
+  "flag": ""
+ },
+ {
+  "id": "m_remcolors",
+  "category": "Using the modules",
+  "question": "What do the reminder colors mean?",
+  "keywords": [
+   "colors",
+   "red",
+   "yellow",
+   "green",
+   "overdue",
+   "rang"
+  ],
+  "answer": "Green means more than 7 days away, yellow means within 7 days, and red means overdue.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "m_learn",
+  "category": "Using the modules",
+  "question": "What is the Learn page?",
+  "keywords": [
+   "learn",
+   "lessons",
+   "seekhna",
+   "lesson"
+  ],
+  "answer": "It has short lessons on nisab, riba, committees (BC), halal budgeting and why to write down loans. Tap a question to open its answer.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "m_reports",
+  "category": "Using the modules",
+  "question": "How do I download my report?",
+  "keywords": [
+   "report",
+   "download report",
+   "pdf",
+   "summary",
+   "report kaise"
+  ],
+  "answer": "Open Reports to see your summary and press 'Download report (Markdown)'. If you have income or expense entries you can also download a CSV. A PDF report is planned.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "m_photo",
+  "category": "Using the modules",
+  "question": "How do I change my profile photo?",
+  "keywords": [
+   "profile photo",
+   "photo",
+   "picture",
+   "dp",
+   "photo lagana"
+  ],
+  "answer": "Open Profile, choose a PNG or JPG in 'Profile photo' and press 'Save profile'.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "m_profile",
+  "category": "Using the modules",
+  "question": "How do I change my name or zakat date?",
+  "keywords": [
+   "change name",
+   "change date",
+   "edit profile",
+   "naam badalna",
+   "date badalna"
+  ],
+  "answer": "Open Profile, edit the name or zakat date and press 'Save profile'.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "z_nisab",
+  "category": "Zakat basics",
+  "question": "What is nisab?",
+  "keywords": [
+   "nisab",
+   "nisab kya hai",
+   "minimum wealth",
+   "nisaab"
+  ],
+  "answer": "Nisab is the minimum wealth after which zakat becomes due. The app uses the silver nisab, 612.36 g of silver, valued at the rate you enter. Some scholars also consider a gold-based nisab, so please ask your scholar which applies to you.",
+  "answer_ur": "Nisab wealth ki wo kam az kam had hai jis ke baad zakat farz hoti hai. App chandi ka nisab (612.36 gram) istemal karti hai. Kuch ulama sone ka nisab bhi dekhte hain, scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_below",
+  "category": "Zakat basics",
+  "question": "Why does the app say I am below nisab?",
+  "keywords": [
+   "below nisab",
+   "zakat nahi",
+   "no zakat",
+   "zero zakat",
+   "zakat zero",
+   "nisab se kam"
+  ],
+  "answer": "Your net wealth (assets + loans owed to you - debts) is lower than the nisab, so the app shows no zakat due. Check that you entered all assets and that your gold and silver rates are current.",
+  "answer_ur": "Aap ki net wealth nisab se kam hai. Dekhein ke saare assets likhe hain aur rate sahi hain.",
+  "flag": ""
+ },
+ {
+  "id": "z_paid",
+  "category": "Zakat basics",
+  "question": "How do I record zakat I already paid?",
+  "keywords": [
+   "paid zakat",
+   "zakat ada",
+   "record zakat",
+   "zakat de di",
+   "zakat paid",
+   "zakat ada ki"
+  ],
+  "answer": "Open Giving, choose type 'Zakat', enter the amount and recipient and save. The Zakat page then shows 'Paid so far' and 'Remaining'.",
+  "answer_ur": "Giving mein type 'Zakat' chun kar amount aur recipient likhein. Zakat page par 'Paid so far' aur 'Remaining' nazar aayenge.",
+  "flag": ""
+ },
+ {
+  "id": "z_remaining",
+  "category": "Zakat basics",
+  "question": "What does 'Remaining' mean?",
+  "keywords": [
+   "remaining",
+   "baqi zakat",
+   "baqi",
+   "balance zakat"
+  ],
+  "answer": "Remaining is zakat due minus the zakat you recorded as paid in the Giving page.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "z_year",
+  "category": "Zakat basics",
+  "question": "What is the lunar year and the 354 days?",
+  "keywords": [
+   "lunar year",
+   "hijri year",
+   "354",
+   "saal",
+   "hijri date",
+   "islamic year"
+  ],
+  "answer": "Zakat is based on a lunar (Hijri) year of about 354 days. The app moves your zakat date forward in 354-day steps and shows the Hijri date too.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_goldnisab",
+  "category": "Zakat basics",
+  "question": "Why does the app use silver nisab and not gold?",
+  "keywords": [
+   "gold nisab",
+   "87.48",
+   "sone ka nisab",
+   "which nisab",
+   "silver nisab",
+   "nisab konsa"
+  ],
+  "answer": "The app currently uses one standard method, the silver nisab. Some scholars use the gold nisab (about 87.48 g) for gold. A choice by school of thought is planned. Please confirm with your scholar.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_jewelry",
+  "category": "Zakat basics",
+  "question": "Is zakat due on jewelry?",
+  "keywords": [
+   "jewelry",
+   "jewellery",
+   "zewar",
+   "gehne",
+   "gold jewellery",
+   "jewelry zakat"
+  ],
+  "answer": "Scholars discuss this question and views differ. If you add your jewelry as 'Gold (grams)', the app includes it in the calculation. Please confirm the ruling for your case with a qualified scholar.",
+  "answer_ur": "Zewar ke bare mein ulama ki raaye mukhtalif hai. Agar aap use 'Gold (grams)' mein likhein to app hisaab mein shamil karti hai. Apne scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_bank",
+  "category": "Zakat basics",
+  "question": "What if my bank already deducted zakat?",
+  "keywords": [
+   "bank deduction",
+   "already deducted",
+   "bank zakat",
+   "bank se kat gayi",
+   "deducted",
+   "bank ne kaat li"
+  ],
+  "answer": "The app does not have an 'already deducted' option yet, so a bank deduction may be counted twice. Record the deducted amount in Giving as Zakat so 'Remaining' reflects it, and ask your scholar how to treat it.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_debts",
+  "category": "Zakat basics",
+  "question": "How are debts handled in the calculation?",
+  "keywords": [
+   "debts",
+   "qarz zakat",
+   "minus debts",
+   "deduct debt",
+   "debt deduction",
+   "qarz minus"
+  ],
+  "answer": "Debts you owe (open 'I owe' loans) are subtracted from your wealth, and open loans owed to you are added. Scholars discuss some details, so confirm unusual cases with a scholar.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_bc",
+  "category": "Zakat basics",
+  "question": "Is a committee (BC) zakatable?",
+  "keywords": [
+   "bc",
+   "committee",
+   "kameti",
+   "bc zakat",
+   "committee zakat"
+  ],
+  "answer": "Scholars discuss this in detail. In general, money you have received or are owed counts as wealth. You can record money still owed to you as 'Owed to me' in Qarz. Please ask your scholar about your exact case.",
+  "answer_ur": "BC ke bare mein ulama tafseel se baat karte hain. Jo paisa milna hai use Qarz mein 'Owed to me' likh sakte hain. Apne scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "p_password",
+  "category": "Common problems",
+  "question": "I forgot my password. What can I do?",
+  "keywords": [
+   "forgot password",
+   "password bhool",
+   "reset password",
+   "password yaad nahi",
+   "password change"
+  ],
+  "answer": "There is no password reset yet. For now you can create a new account with a different email. A reset feature is planned together with a secure database.",
+  "answer_ur": "Abhi password reset nahi hai. Filhal aap kisi aur email se naya account bana sakte hain. Reset feature aage aayega.",
+  "flag": ""
+ },
+ {
+  "id": "p_data",
+  "category": "Common problems",
+  "question": "My data is missing. Why?",
+  "keywords": [
+   "data missing",
+   "data gone",
+   "data ud gaya",
+   "lost data",
+   "data nahi",
+   "entries gone"
+  ],
+  "answer": "The current version stores data in a simple file on the host, which can be reset when the server restarts. Download your reports and CSV files regularly. A secure database is planned to fix this.",
+  "answer_ur": "Abhi data host par ek file mein hota hai jo server restart par reset ho sakti hai. Reports aur CSV download karte rahein. Secure database aage aayega.",
+  "flag": ""
+ },
+ {
+  "id": "p_slow",
+  "category": "Common problems",
+  "question": "The app is slow the first time I open it.",
+  "keywords": [
+   "slow",
+   "loading",
+   "first open",
+   "der se",
+   "sleep",
+   "wake up",
+   "khulne mein der",
+   "not opening"
+  ],
+  "answer": "The hosting puts the app to sleep when nobody uses it. Wait 10 to 30 seconds, press the wake-up button if shown, or refresh once.",
+  "answer_ur": "Hosting app ko so jane deti hai. 10 se 30 second intezar karein ya ek baar refresh karein.",
+  "flag": ""
+ },
+ {
+  "id": "p_wrong",
+  "category": "Common problems",
+  "question": "My zakat amount looks wrong.",
+  "keywords": [
+   "wrong zakat",
+   "galat",
+   "incorrect",
+   "zakat zyada",
+   "zakat kam",
+   "check rates",
+   "amount galat"
+  ],
+  "answer": "Check four things: all assets entered, gold and silver in grams (not rupees), current rates on the Zakat page, and open loans on the Qarz page. Remember the app uses the silver nisab and 2.5%.",
+  "answer_ur": "Chaar cheezein dekhein: saare assets, gold aur silver grams mein, Zakat page ke aaj ke rate, aur Qarz page ke open loans.",
+  "flag": ""
+ },
+ {
+  "id": "p_upload",
+  "category": "Common problems",
+  "question": "My profile photo will not upload.",
+  "keywords": [
+   "photo upload",
+   "upload nahi",
+   "image problem",
+   "photo not working",
+   "photo nahi lag rahi"
+  ],
+  "answer": "Use a PNG or JPG that is not very large, then press 'Save profile'. On some phones the file picker can be slow; try again or use a smaller image.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "p_sample",
+  "category": "Common problems",
+  "question": "I pressed 'Load sample data' by mistake.",
+  "keywords": [
+   "replaced data",
+   "mistake sample",
+   "sample galti",
+   "data replace",
+   "sample data undo"
+  ],
+  "answer": "Sample data replaces your entries and cannot be undone. Remove the demo entries on each page and add your own again.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "p_blank",
+  "category": "Common problems",
+  "question": "I see a blank page or an error.",
+  "keywords": [
+   "blank page",
+   "error",
+   "not working",
+   "crash",
+   "khali page",
+   "kaam nahi kar raha"
+  ],
+  "answer": "Refresh the page. If it still fails, log out and back in. If it keeps happening, tell the person who shared the app which page and what you did just before.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "v_safe",
+  "category": "Privacy and security",
+  "question": "Is my data safe?",
+  "keywords": [
+   "safe",
+   "secure",
+   "privacy",
+   "data safe",
+   "mehfooz",
+   "security",
+   "data private"
+  ],
+  "answer": "Your password is stored hashed, not in plain text, and the app never asks for card or bank details. The current version keeps data in a simple file on the host, so please do not enter more than you are comfortable with until the secure database arrives.",
+  "answer_ur": "Aap ka password hashed form mein save hota hai aur app card ya bank ki tafseel kabhi nahi mangti. Abhi data host ki file mein hai, is liye secure database aane tak sirf utna daalein jitna aap theek samjhein.",
+  "flag": ""
+ },
+ {
+  "id": "v_money",
+  "category": "Privacy and security",
+  "question": "Does the app handle my money?",
+  "keywords": [
+   "handle money",
+   "bank connect",
+   "payment",
+   "paisa",
+   "transfer",
+   "does it hold money",
+   "bank link"
+  ],
+  "answer": "No. Zakhira never holds, sends or receives money and does not connect to your bank. It only calculates and keeps records you type in.",
+  "answer_ur": "Nahi. Zakhira kabhi paisa hold, bhej ya receive nahi karti aur bank se connect nahi hoti. Ye sirf hisaab aur aap ka likha hua record rakhti hai.",
+  "flag": ""
+ },
+ {
+  "id": "v_delete",
+  "category": "Privacy and security",
+  "question": "Can I delete my account or data?",
+  "keywords": [
+   "delete account",
+   "delete data",
+   "remove account",
+   "account delete",
+   "data delete"
+  ],
+  "answer": "There is no delete-account button yet. You can remove assets, loans and other entries one by one. A delete-my-data option is planned.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "v_share",
+  "category": "Privacy and security",
+  "question": "Is my data shared with anyone?",
+  "keywords": [
+   "shared",
+   "third party",
+   "sell data",
+   "share data",
+   "data share",
+   "kisi se share"
+  ],
+  "answer": "The app does not share or sell your data. Your records are kept with the app's hosting.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "a_install",
+  "category": "Android app",
+  "question": "How do I install the Android app?",
+  "keywords": [
+   "install",
+   "apk",
+   "android",
+   "download app",
+   "install kaise",
+   "app install"
+  ],
+  "answer": "Open the APK file you were sent, allow 'Install unknown apps' if Android asks, and press Install. The Android app opens the Zakhira website inside an app window, so you need internet.",
+  "answer_ur": "Mili hui APK file kholein, agar Android poochay to 'Install unknown apps' allow karein aur Install dabayein. Android app website ko app ke andar kholti hai, is liye internet chahiye.",
+  "flag": ""
+ },
+ {
+  "id": "a_blocked",
+  "category": "Android app",
+  "question": "Android blocks the installation. What should I do?",
+  "keywords": [
+   "unknown sources",
+   "blocked",
+   "play protect",
+   "install nahi ho rahi",
+   "cannot install",
+   "app blocked"
+  ],
+  "answer": "Open Android settings, allow installing apps from the app you used to open the file (for example Chrome or Files), then try again. If Play Protect warns you, choose 'Install anyway' only if you trust the person who sent the file.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "a_notif",
+  "category": "Android app",
+  "question": "Will the app send notifications?",
+  "keywords": [
+   "push notification",
+   "notifications",
+   "notification",
+   "alert aayega"
+  ],
+  "answer": "Not yet. Reminders appear inside the app only. Notifications are planned for the native mobile app.",
+  "answer_ur": "Abhi nahi. Reminders sirf app ke andar dikhte hain. Notifications aage aane wali mobile app mein hongi.",
+  "flag": ""
+ },
+ {
+  "id": "a_ios",
+  "category": "Android app",
+  "question": "Is there an iPhone version?",
+  "keywords": [
+   "iphone",
+   "ios",
+   "apple",
+   "iphone app"
+  ],
+  "answer": "Not yet. You can open the website in Safari on an iPhone. A native iOS version is planned after the Android release.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "l_rates",
+  "category": "Limitations and roadmap",
+  "question": "Are gold and silver rates automatic?",
+  "keywords": [
+   "automatic rates",
+   "live rates",
+   "auto rate",
+   "rate automatic",
+   "live rate"
+  ],
+  "answer": "Not yet. You enter the rates yourself on the Zakat page. Live or admin-updated rates are planned.",
+  "answer_ur": "Abhi nahi. Rate aap khud Zakat page par daalte hain. Live rate aage aayega.",
+  "flag": ""
+ },
+ {
+  "id": "l_roadmap",
+  "category": "Limitations and roadmap",
+  "question": "What features are coming next?",
+  "keywords": [
+   "roadmap",
+   "coming soon",
+   "upcoming",
+   "future",
+   "naya",
+   "new features",
+   "kya aayega"
+  ],
+  "answer": "Planned: a secure database, password reset, live metal rates, phone notifications, a native mobile app, PDF reports, a nisab choice by school of thought, an 'already deducted by bank' option and more.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "l_fatwa",
+  "category": "Limitations and roadmap",
+  "question": "Does the app give fatwas or religious rulings?",
+  "keywords": [
+   "fatwa",
+   "ruling",
+   "halal haram",
+   "jaiz",
+   "scholar",
+   "fatwa dena",
+   "masla"
+  ],
+  "answer": "No. Zakhira calculates using a standard method and gives general information. Schools of thought differ, so always confirm the final ruling with a qualified scholar.",
+  "answer_ur": "Nahi. Zakhira ek standard tareeqe se hisaab karti hai aur aam maloomat deti hai. Final hukm ke liye qualified scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "l_offline",
+  "category": "Limitations and roadmap",
+  "question": "Does the app work offline?",
+  "keywords": [
+   "offline",
+   "internet",
+   "no internet",
+   "bina internet",
+   "internet ke baghair"
+  ],
+  "answer": "No. The current website and the Android app that opens it need an internet connection. An offline calculator is planned for the native app.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "l_lang",
+  "category": "Limitations and roadmap",
+  "question": "Does the app support Urdu?",
+  "keywords": [
+   "urdu",
+   "language",
+   "zaban",
+   "urdu language",
+   "roman urdu"
+  ],
+  "answer": "The screens are in English. This assistant understands Roman Urdu questions and answers many of them in Roman Urdu. Full Urdu screens may come later.",
+  "answer_ur": "Screens English mein hain. Ye assistant Roman Urdu sawal samajhta hai aur kai jawab Roman Urdu mein deta hai.",
+  "flag": ""
+ },
+ {
+  "id": "l_contact",
+  "category": "Limitations and roadmap",
+  "question": "How can I contact support or report a problem?",
+  "keywords": [
+   "contact",
+   "support",
+   "help",
+   "report problem",
+   "rabta",
+   "complaint",
+   "feedback"
+  ],
+  "answer": "Zakhira has no support inbox inside the app yet. {support} Please say which page you were on and what you did.",
+  "answer_ur": "",
+  "flag": ""
+ }
+]
