@@ -1,5 +1,5 @@
 import streamlit as st, json, os, hashlib, base64, datetime as dt, random
-import functools, mimetypes
+import functools, mimetypes, re, difflib
 import pandas as pd, plotly.express as px, plotly.graph_objects as go
 try:
     from hijridate import Gregorian
@@ -171,15 +171,15 @@ def demo_data():
     u["hist"] = [{"d": str(TODAY - dt.timedelta(days=30 * (5 - i))), "v": 1450000 + i * 160000 + r.randint(-40000, 40000)} for i in range(6)]
     save()
 
-PAGES = ["🏠 Dashboard", "💰 Assets", "🧮 Zakat", "💸 Income & Expenses", "🎯 Goals", "🤝 Qarz (Loans)", "📈 Invest", "🤲 Giving", "🌙 Seasonal", "⚖️ Inheritance", "⏰ Reminders", "📚 Learn", "📄 Reports", "⚙️ Profile"]
+PAGES = ["🏠 Dashboard", "💰 Assets", "🧮 Zakat", "💸 Income & Expenses", "🎯 Goals", "🤝 Qarz (Loans)", "📈 Invest", "🤲 Giving", "🌙 Seasonal", "⚖️ Inheritance", "⏰ Reminders", "📚 Learn", "📄 Reports", "⚙️ Profile", "💬 Ask Zakhira"]
 KEYS = {"gold": 1, "silver": 1, "nisab": 2, "zakat": 2, "budget": 3, "expense": 3, "income": 3, "hajj": 4, "umrah": 4, "goal": 4, "saving": 4, "loan": 5, "qarz": 5, "bc": 5, "committee": 5, "debt": 5, "sip": 6, "invest": 6, "halal": 6,
-        "sadaqah": 7, "charity": 7, "fitrana": 8, "qurbani": 8, "ramadan": 8, "inherit": 9, "faraid": 9, "will": 9, "remind": 10, "learn": 11, "riba": 11, "report": 12, "photo": 13, "profile": 13}
+        "sadaqah": 7, "charity": 7, "fitrana": 8, "qurbani": 8, "ramadan": 8, "inherit": 9, "faraid": 9, "will": 9, "remind": 10, "learn": 11, "riba": 11, "report": 12, "photo": 13, "profile": 13, "help": 14, "chat": 14, "faq": 14, "question": 14, "assistant": 14}
 with st.sidebar:
     c1, c2 = st.columns([1, 3])
     if u["photo"]: c1.markdown(f'<img class="av" style="width:44px;height:44px" src="data:image/png;base64,{u["photo"]}">', unsafe_allow_html=True)
     else: c1.markdown('<div style="font-size:2rem">🪙</div>', unsafe_allow_html=True)
     c2.markdown(f"**{u['name'].split()[0]}**<br><small>Assalamualaikum</small>", unsafe_allow_html=True)
-    page = st.radio("Menu", PAGES, label_visibility="collapsed")
+    page = st.radio("Menu", PAGES, key="page", label_visibility="collapsed")
     st.segmented_control("Theme", ["Light", "Dark"], default="Light", key="theme", label_visibility="collapsed")
     q = st.text_input("Search", placeholder="Search (gold, hajj, bc, sip...)", label_visibility="collapsed").lower().strip()
     for k, i in KEYS.items():
@@ -378,4 +378,123 @@ def profile():
     st.divider()
     if st.button("✨ Load sample data (replaces your data)"): demo_data(); st.rerun()
 
-dict(zip(PAGES, [dashboard, assets, zakat, flow, goals, qarz, invest, giving, seasonal, inherit, reminders, learn, reports, profile]))[page]()
+
+# ---------------- Ask Zakhira (FAQ chatbot, runs locally, no external API) ----------------
+BASE = os.path.dirname(os.path.abspath(__file__))
+UNANS_PATH, FB_PATH = os.path.join(BASE, "unanswered.json"), os.path.join(BASE, "feedback.json")
+def _jload(p, default):
+    try: return json.load(open(p, encoding="utf-8"))
+    except Exception: return default
+def _jsave(p, d):
+    try: json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False)
+    except Exception: pass   # read-only host: skip silently
+@st.cache_data
+def load_faq(): return _jload(os.path.join(BASE, "faq.json"), [])
+STOP = set("a an the is are am to of in on for and or do does did i my me you your it this that how what why can with at be by from as please".split())
+RU = set("kaise kya kitni kitna hai hain mein mai ka ki ke karun karon nahi nahin mujhe meri mera mere kab kyun kyu bhool hoga hota karna banti kahan kidhar aur se ko ho hoti daalun likhun dikhta".split())
+RU_STRONG = {"kaise", "kitni", "kitna", "karun", "karon", "nahi", "meri", "mera", "bhool", "kya", "kyun", "banti", "daalun"}
+def norm(t):
+    t = re.sub(r"[^a-z0-9/.\s]", " ", t.lower()); t = re.sub(r"(?<!\d)\.|\.(?!\d)", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+def toks(t): return [w for w in norm(t).split() if w not in STOP]
+def _has(kn, qn): return re.search(r"(?<![a-z0-9])" + re.escape(kn) + r"(?![a-z0-9])", qn) is not None
+def score(qn, qt, e):
+    sc = 0.0; hit = set(); qs = set(qt)
+    for k in e["keywords"]:
+        kn = norm(k)
+        if not kn: continue
+        if _has(kn, qn): sc += 3.0 if " " in kn else 2.2; hit |= set(kn.split())
+        else:
+            kt = set(kn.split()); ov = len(kt & qs)
+            if len(kt) > 1 and ov: sc += 1.2 * ov / len(kt)
+    if qs: sc += 2 * len(hit & qs) / len(qs)          # how much of the question the keywords explain
+    et = set(toks(e["question"]))
+    if et and qs: sc += 3 * len(et & qs) / len(et | qs)
+    return sc + 2 * difflib.SequenceMatcher(None, qn, norm(e["question"])).ratio()
+THRESH = 3.6
+PAGE_OF = {"m_dash": 0, "m_barakah": 0, "m_asset_add": 1, "m_gold_add": 1, "m_tola": 1, "m_asset_fix": 1, "m_house": 1, "m_zakat_calc": 2, "m_rates": 2, "m_formula": 2, "z_nisab": 2, "z_below": 2, "z_remaining": 2, "p_wrong": 2,
+           "m_income": 3, "m_503020": 3, "m_goals": 4, "m_goal_monthly": 4, "m_qarz": 5, "m_settle": 5, "z_debts": 5, "z_bc": 5, "m_invest": 6, "m_halalscreen": 6, "m_real": 6, "m_giving": 7, "m_export": 7, "z_paid": 7, "m_fitrana": 8, "m_qurbani": 8,
+           "m_inherit": 9, "m_inherit_limits": 9, "m_rem": 10, "m_remcolors": 10, "m_learn": 11, "m_reports": 12, "m_photo": 13, "m_profile": 13, "gs_sample": 0}
+def support_text():
+    try: return f"You can write to {st.secrets['SUPPORT_EMAIL']}."
+    except Exception: return "Please contact the person who shared the app with you."
+def personal(qn):
+    mine = re.search(r"\b(my|mine|meri|mera|mere|apni|current)\b", qn) is not None
+    if re.search(r"(next zakat|agli zakat|zakat kab|when.*zakat|zakat.*when)", qn) and (mine or re.search(r"next|agli|kab", qn)):
+        nz = next_zakat(); return f"Your next zakat date is **{nz}**, in {(nz - TODAY).days} days. Open 🧮 Zakat for the full breakdown.", 2
+    if mine and "zakat" in qn and re.search(r"(due|kitni|kitna|how much|banti|amount|owe)", qn):
+        if net >= nisab: return f"Based on your records, your zakat due is **{fmt(due)}** (2.5% of net wealth {fmt(net)}). You have recorded {fmt(paid())} as paid, so **{fmt(max(0, due - paid()))}** remains. Check that your gold and silver rates are current. For a final ruling, please confirm with a qualified scholar.", 2
+        return f"Your net wealth {fmt(net)} is below the nisab {fmt(nisab)}, so no zakat is due based on your records. For a final ruling, please confirm with a qualified scholar.", 2
+    if mine and re.search(r"(net worth|net wealth|total wealth|total assets)", qn): return f"Your net worth is **{fmt(net)}** (assets and loans owed to you {fmt(pos)}, minus debts {fmt(debt)}).", 0
+    if (mine or "current" in qn) and "nisab" in qn: return f"At your silver rate of {fmt(u['rates']['silver'])} per gram, the nisab (612.36 g of silver) is **{fmt(nisab)}**.", 2
+    if mine and re.search(r"(paid|given|diya|ada)", qn) and re.search(r"(zakat|sadaqah|giving)", qn): return f"You have recorded **{fmt(paid())}** as zakat paid and {fmt(sum(t['amt'] for t in u['txs']))} given in total.", 7
+    return None
+def _clean_log(t):
+    t = re.sub(r"\S+@\S+", "", t.lower()); t = re.sub(r"\d+", "#", t); return re.sub(r"\s+", " ", t).strip()[:120]
+def reply(q):
+    raw = q.strip(); qn = norm(raw); qt = toks(raw); words = qn.split()
+    if re.search(r"\d{12,}", re.sub(r"[\s-]", "", raw)):
+        return {"text": "Please do not type card, bank account or ID numbers here. Zakhira never needs them.", "id": None, "related": [], "page": None}
+    if qn in {"hi", "hello", "hey", "salam", "assalamualaikum", "assalamu alaikum", "asalam o alaikum", "aoa"}:
+        return {"text": "Wa alaikum assalam! Ask me about zakat or how to use any page, or pick a quick question.", "id": None, "related": [], "page": None}
+    if re.search(r"\b(thanks|thank you|shukriya|jazakallah)\b", qn):
+        return {"text": "You are welcome! Ask me anything else about the app.", "id": None, "related": [], "page": None}
+    ur = len(RU & set(words)) >= 2 or bool(RU_STRONG & set(words))
+    p = personal(qn)
+    if p: return {"text": p[0], "id": None, "related": [], "page": p[1]}
+    faq = load_faq(); ranked = sorted(((score(qn, qt, e), e) for e in faq), key=lambda x: -x[0])
+    if ranked and ranked[0][0] >= THRESH:
+        e = ranked[0][1]; txt = (e["answer_ur"] if ur and e.get("answer_ur") else e["answer"]).replace("{support}", support_text())
+        if e.get("flag") == "scholar" and "scholar" not in txt.lower(): txt += "\n\n*For a final ruling, please confirm with a qualified scholar.*"
+        if e.get("flag") == "invest" and "financial advice" not in txt.lower(): txt += "\n\n*This is not financial advice. Verify before you decide.*"
+        rel = [x[1]["id"] for x in ranked[1:4] if x[0] >= THRESH * 0.55]
+        return {"text": txt, "id": e["id"], "related": rel, "page": PAGE_OF.get(e["id"])}
+    cl = _clean_log(raw)
+    if cl:
+        un = _jload(UNANS_PATH, {}); un[cl] = un.get(cl, 0) + 1; _jsave(UNANS_PATH, un)
+    near = next((i for k, i in KEYS.items() if k in qn), None)
+    txt = "I am not sure about that yet. Try different words, or pick a quick question below." + (f" The closest page may be **{PAGES[near]}**." if near is not None else "")
+    return {"text": txt, "id": None, "related": [], "page": near}
+def _ask(t): st.session_state["pending"] = t
+def _goto(p): st.session_state["page"] = p
+def _vote(i, v):
+    m = st.session_state["chat"][i]; m["voted"] = v
+    if m.get("id"):
+        fb = _jload(FB_PATH, {}); d = fb.setdefault(m["id"], {"up": 0, "down": 0}); d[v] += 1; _jsave(FB_PATH, fb)
+def _is_admin():
+    try: return me == str(st.secrets["ADMIN_EMAIL"]).strip().lower()
+    except Exception: return False
+def ask():
+    st.header("💬 Ask Zakhira")
+    st.caption("Quick answers about zakat and how to use the app. This is general guidance, not a religious ruling.")
+    chat = st.session_state.setdefault("chat", []); pend = st.session_state.pop("pending", None)
+    faq = {e["id"]: e for e in load_faq()}
+    QUICK = ["How do I calculate my zakat?", "How do I add gold?", "What is nisab?", "How do reminders work?", "How do I record a loan?", "Is my data safe?", "What is my zakat due?", "How do I install the Android app?"]
+    with st.expander("Quick questions", expanded=not chat):
+        cols = st.columns(2)
+        for i, qq in enumerate(QUICK): cols[i % 2].button(qq, key=f"qq{i}_{len(chat)}", on_click=_ask, args=(qq,))
+    q = st.chat_input("Ask about zakat or how to use the app...") or pend
+    if q:
+        chat.append({"role": "user", "content": q}); r = reply(q)
+        chat.append({"role": "assistant", "content": r["text"], "id": r["id"], "related": r["related"], "page": r["page"]})
+    if not chat:
+        with st.chat_message("assistant"): st.markdown("Assalamualaikum! I can explain every page of Zakhira and answer common zakat questions. You can write in English or Roman Urdu.")
+    for m in chat:
+        with st.chat_message(m["role"]): st.markdown(m["content"])
+    if chat and chat[-1]["role"] == "assistant":
+        i = len(chat) - 1; m = chat[-1]; c = st.columns([1, 1, 4])
+        if m.get("id") and not m.get("voted"):
+            c[0].button("👍", key=f"up{i}", on_click=_vote, args=(i, "up")); c[1].button("👎", key=f"dn{i}", on_click=_vote, args=(i, "down"))
+        elif m.get("voted"): c[0].caption("Thanks for the feedback!")
+        if m.get("page") is not None: st.button(f"Open {PAGES[m['page']]}", key=f"pg{i}", on_click=_goto, args=(PAGES[m["page"]],))
+        for j, rid in enumerate(m.get("related") or []):
+            if rid in faq: st.button("Related: " + faq[rid]["question"], key=f"rel{i}_{j}", on_click=_ask, args=(faq[rid]["question"],))
+    if chat: st.button("Clear chat", key="clr", on_click=lambda: st.session_state.update(chat=[]))
+    if _is_admin():
+        with st.expander("Admin: top unanswered questions and feedback"):
+            un = _jload(UNANS_PATH, {})
+            st.dataframe(pd.DataFrame(sorted(un.items(), key=lambda x: -x[1])[:20], columns=["question", "times asked"]), width="stretch") if un else st.caption("No unanswered questions yet.")
+            fb = _jload(FB_PATH, {})
+            if fb: st.dataframe(pd.DataFrame([{"entry": k, "up": v["up"], "down": v["down"]} for k, v in fb.items()]).sort_values("down", ascending=False), width="stretch")
+
+dict(zip(PAGES, [dashboard, assets, zakat, flow, goals, qarz, invest, giving, seasonal, inherit, reminders, learn, reports, profile, ask]))[page]()

@@ -23,6 +23,13 @@ Put these image files next to `app.py` (or in an `assets` folder). PNG, JPG or W
 - `login_art`: square illustration for the login page
 - `tile_e` (net worth), `tile_g` (zakat due), `tile_s` (gold + silver), `tile_b` (saved), `tile_r` (given): small transparent PNG icons
 
+## Ask Zakhira chatbot
+The sidebar page "Ask Zakhira" answers common questions and explains every module. It needs no paid service and runs fully inside the app.
+- `faq.json` holds all questions and answers (73 entries). Each entry has an id, category, question, keywords (English and Roman Urdu), answer, optional `answer_ur`, and an optional flag (`scholar` or `invest`) that adds a disclaimer.
+- To add or fix an answer, edit `faq.json` on GitHub and commit. The app redeploys automatically.
+- Questions the bot could not answer are saved (without numbers or emails) in `unanswered.json`, and thumbs up/down votes in `feedback.json`. To read them, add `ADMIN_EMAIL = "your@email.com"` in the app's Secrets (Streamlit Cloud > Manage app > Settings > Secrets), log in with that email and open the Admin box at the bottom of the chat page. Optional: `SUPPORT_EMAIL` shows a contact address in the support answer.
+- On Streamlit Cloud these two log files can reset when the app restarts, so copy the list from time to time.
+
 ## Flutter app
 ```
 flutter create zakhira && cd zakhira
