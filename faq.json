@@ -24,7 +24,17 @@
    "shuru kaise",
    "begin",
    "first steps",
-   "kaise shuru karun"
+   "kaise shuru karun",
+   "how to use this app",
+   "how to use app",
+   "app kaise use karun",
+   "app use kaise karte hain",
+   "how does this app work",
+   "app kaise kaam karti hai",
+   "guide me",
+   "app guide",
+   "tutorial",
+   "how to use zakhira"
   ],
   "answer": "1) Create an account. 2) Add your assets (Assets page) and any loans (Qarz page). 3) Open the Zakat page and enter today's gold and silver rates. 4) Read your result. Or press 'Load sample data' on the Dashboard to see how everything looks first.",
   "answer_ur": "1) Account banayein. 2) Assets aur qarz likhein. 3) Zakat page par aaj ka gold aur silver ka rate daalein. 4) Nateeja dekhein. Pehle namoona dekhna ho to Dashboard par 'Load sample data' dabayein.",
@@ -227,7 +237,17 @@
    "silver add",
    "chandi",
    "gold grams",
-   "gold enter"
+   "gold enter",
+   "add jewelry",
+   "add my jewelry",
+   "jewelry add",
+   "add ornaments",
+   "how do i add jewelry",
+   "gold value",
+   "see gold value",
+   "see my gold value",
+   "gold ki value",
+   "value of my gold"
   ],
   "answer": "On the Assets page choose 'Gold (grams)' or 'Silver (grams)' and enter the weight in grams, not rupees. The app multiplies by the rate you set on the Zakat page. Update the rate there so the value is current.",
   "answer_ur": "Assets mein 'Gold (grams)' ya 'Silver (grams)' chunein aur rupay ki jagah grams likhein. App Zakat page ke rate se value nikalti hai.",
@@ -258,7 +278,13 @@
    "edit asset",
    "galat entry",
    "fix entry",
-   "asset hatana"
+   "asset hatana",
+   "remove an entry",
+   "remove entry mistake",
+   "delete entry",
+   "added by mistake",
+   "wrong entry",
+   "entry galat"
   ],
   "answer": "Press 'Remove' beside the entry and add it again with the correct amount. There is no edit button yet.",
   "answer_ur": "",
@@ -371,7 +397,13 @@
    "saving",
    "bachat",
    "target",
-   "goal kaise banaun"
+   "goal kaise banaun",
+   "wedding goal",
+   "shaadi goal",
+   "saving for wedding",
+   "goal for house",
+   "goal for wedding",
+   "car goal"
   ],
   "answer": "Open Goals, pick a preset (Hajj, Umrah, Qurbani, emergency fund and more), enter the target and what you have saved, and press 'Add goal'. Add savings later with 'Add savings'. Entering savings only updates a record; no money moves.",
   "answer_ur": "Goals page par preset chunein, target aur ab tak ki bachat likhein aur 'Add goal' dabayein. Baad mein 'Add savings' se paisa jorein. Isse asli paisa nahi hilta.",
@@ -418,7 +450,13 @@
    "repaid",
    "wapas mil gaye",
    "loan closed",
-   "settled"
+   "settled",
+   "mark loan repaid",
+   "mark as repaid",
+   "mark a loan as repaid",
+   "loan repaid",
+   "loan wapas",
+   "mark loan paid"
   ],
   "answer": "Press 'Settle' when a loan is repaid. A settled loan no longer counts in your zakat, and you can press 'Reopen' to undo it.",
   "answer_ur": "",
@@ -483,7 +521,14 @@
    "fidya",
    "kaffara",
    "record giving",
-   "sadqa"
+   "sadqa",
+   "how much i donated",
+   "see donations",
+   "donation history",
+   "kitna donate kiya",
+   "my donations",
+   "donated",
+   "where do i see donations"
   ],
   "answer": "Open Giving, choose the type (Zakat, Sadaqah, Fidya, Kaffara or Fitrana), enter the amount and who you gave to, and press 'Save record'. Only records of type Zakat count toward 'zakat paid'.",
   "answer_ur": "Giving page par type, amount aur 'Given to' likh kar 'Save record' dabayein. Sirf 'Zakat' type zakat ki ada mein judta hai.",
@@ -543,7 +588,6 @@
    "inheritance",
    "wirasat",
    "faraid",
-   "will",
    "virasat",
    "inheritance calculator",
    "jaidaad"
@@ -558,13 +602,14 @@
   "question": "What does the Inheritance calculator not cover?",
   "keywords": [
    "siblings",
-   "brother",
-   "sister",
+   "brother and sister",
+   "brothers and sisters",
    "grandparents",
    "not covered",
-   "dada",
-   "dadi",
-   "bhai behan"
+   "dada dadi",
+   "nana nani",
+   "bhai behan",
+   "other heirs"
   ],
   "answer": "It covers only spouse, parents, sons and daughters. Siblings, grandparents and other relatives are not included, and complex cases need a scholar.",
   "answer_ur": "",
@@ -595,7 +640,11 @@
    "yellow",
    "green",
    "overdue",
-   "rang"
+   "rang",
+   "reminders colored",
+   "reminder colour",
+   "how are reminders colored",
+   "reminder color"
   ],
   "answer": "Green means more than 7 days away, yellow means within 7 days, and red means overdue.",
   "answer_ur": "",
@@ -639,7 +688,14 @@
    "photo",
    "picture",
    "dp",
-   "photo lagana"
+   "photo lagana",
+   "upload my picture",
+   "upload picture",
+   "upload my photo",
+   "picture upload",
+   "profile picture",
+   "upload photo",
+   "apni tasveer"
   ],
   "answer": "Open Profile, choose a PNG or JPG in 'Profile photo' and press 'Save profile'.",
   "answer_ur": "",
@@ -668,7 +724,14 @@
    "nisab",
    "nisab kya hai",
    "minimum wealth",
-   "nisaab"
+   "nisaab",
+   "minimum amount",
+   "minimum for zakat",
+   "minimum zakat",
+   "least amount",
+   "kam az kam kitna",
+   "threshold",
+   "minimum wealth for zakat"
   ],
   "answer": "Nisab is the minimum wealth after which zakat becomes due. The app uses the silver nisab, 612.36 g of silver, valued at the rate you enter. Some scholars also consider a gold-based nisab, so please ask your scholar which applies to you.",
   "answer_ur": "Nisab wealth ki wo kam az kam had hai jis ke baad zakat farz hoti hai. App chandi ka nisab (612.36 gram) istemal karti hai. Kuch ulama sone ka nisab bhi dekhte hain, scholar se poochein.",
@@ -746,7 +809,12 @@
    "sone ka nisab",
    "which nisab",
    "silver nisab",
-   "nisab konsa"
+   "nisab konsa",
+   "how much gold",
+   "gold amount for zakat",
+   "gold needed for zakat",
+   "kitna gold chahiye",
+   "kitna sona"
   ],
   "answer": "The app currently uses one standard method, the silver nisab. Some scholars use the gold nisab (about 87.48 g) for gold. A choice by school of thought is planned. Please confirm with your scholar.",
   "answer_ur": "",
@@ -758,15 +826,18 @@
   "question": "Is zakat due on jewelry?",
   "keywords": [
    "jewelry",
-   "jewellery",
+   "zakat on jewelry",
    "zewar",
    "gehne",
-   "gold jewellery",
-   "jewelry zakat"
+   "jewelry zakat",
+   "jewellery zakat",
+   "gold jewelry zakat",
+   "zewar par zakat"
   ],
-  "answer": "Scholars discuss this question and views differ. If you add your jewelry as 'Gold (grams)', the app includes it in the calculation. Please confirm the ruling for your case with a qualified scholar.",
-  "answer_ur": "Zewar ke bare mein ulama ki raaye mukhtalif hai. Agar aap use 'Gold (grams)' mein likhein to app hisaab mein shamil karti hai. Apne scholar se poochein.",
-  "flag": "scholar"
+  "answer": "Scholars differ. The Hanafi school says zakat is due on gold and silver jewelry that reaches the nisab. Many scholars of the other schools say jewelry kept for permissible wear is not zakatable, while jewelry kept as savings is. If you add your jewelry as Gold (grams), the app includes it. Ask your scholar which view you follow.",
+  "answer_ur": "Ulama mein ikhtilaf hai. Hanafi kehte hain ke nisab ko pahunchne wale sone chandi ke zewar par zakat hai. Doosre madahib ke bohat se ulama kehte hain ke jaiz istemal wale zewar par zakat nahi. App mein 'Gold (grams)' mein likhein to hisaab mein shamil hoti hai. Apne scholar se poochein.",
+  "flag": "scholar",
+  "page": 1
  },
  {
   "id": "z_bank",
@@ -824,10 +895,14 @@
    "password bhool",
    "reset password",
    "password yaad nahi",
-   "password change"
+   "password change",
+   "change password",
+   "how do i change password",
+   "password badalna",
+   "password change kaise"
   ],
-  "answer": "There is no password reset yet. For now you can create a new account with a different email. A reset feature is planned together with a secure database.",
-  "answer_ur": "Abhi password reset nahi hai. Filhal aap kisi aur email se naya account bana sakte hain. Reset feature aage aayega.",
+  "answer": "There is no password change or reset yet. For now you can create a new account with a different email. These features are planned together with a secure database.",
+  "answer_ur": "Abhi password change ya reset nahi hai. Filhal aap kisi aur email se naya account bana sakte hain. Ye features secure database ke saath aayenge.",
   "flag": ""
  },
  {
@@ -938,7 +1013,14 @@
    "data safe",
    "mehfooz",
    "security",
-   "data private"
+   "data private",
+   "store my password",
+   "do you store password",
+   "password stored",
+   "password safe",
+   "is password secure",
+   "password save hota hai",
+   "do you save my password"
   ],
   "answer": "Your password is stored hashed, not in plain text, and the app never asks for card or bank details. The current version keeps data in a simple file on the host, so please do not enter more than you are comfortable with until the secure database arrives.",
   "answer_ur": "Aap ka password hashed form mein save hota hai aur app card ya bank ki tafseel kabhi nahi mangti. Abhi data host ki file mein hai, is liye secure database aane tak sirf utna daalein jitna aap theek samjhein.",
@@ -1018,7 +1100,14 @@
    "play protect",
    "install nahi ho rahi",
    "cannot install",
-   "app blocked"
+   "app blocked",
+   "cant install",
+   "can t install",
+   "cannot install",
+   "unable to install",
+   "install nahi",
+   "installation blocked",
+   "cant install apk"
   ],
   "answer": "Open Android settings, allow installing apps from the app you used to open the file (for example Chrome or Files), then try again. If Play Protect warns you, choose 'Install anyway' only if you trust the person who sent the file.",
   "answer_ur": "",
@@ -1046,7 +1135,13 @@
    "iphone",
    "ios",
    "apple",
-   "iphone app"
+   "iphone app",
+   "available for iphone",
+   "iphone available",
+   "ios available",
+   "zakhira for iphone",
+   "iphone",
+   "apple phone"
   ],
   "answer": "Not yet. You can open the website in Safari on an iPhone. A native iOS version is planned after the Android release.",
   "answer_ur": "",
@@ -1061,7 +1156,12 @@
    "live rates",
    "auto rate",
    "rate automatic",
-   "live rate"
+   "live rate",
+   "how often update rates",
+   "rates update frequency",
+   "gold rates update",
+   "how often do you update",
+   "update gold rates"
   ],
   "answer": "Not yet. You enter the rates yourself on the Zakat page. Live or admin-updated rates are planned.",
   "answer_ur": "Abhi nahi. Rate aap khud Zakat page par daalte hain. Live rate aage aayega.",
@@ -1078,7 +1178,15 @@
    "future",
    "naya",
    "new features",
-   "kya aayega"
+   "kya aayega",
+   "added later",
+   "what will be added",
+   "new features later",
+   "future features",
+   "what is next",
+   "upcoming features",
+   "later versions",
+   "what will you add"
   ],
   "answer": "Planned: a secure database, password reset, live metal rates, phone notifications, a native mobile app, PDF reports, a nisab choice by school of thought, an 'already deducted by bank' option and more.",
   "answer_ur": "",
@@ -1125,7 +1233,14 @@
    "language",
    "zaban",
    "urdu language",
-   "roman urdu"
+   "roman urdu",
+   "hindi",
+   "urdu screen",
+   "urdu version",
+   "urdu app",
+   "hindi screen",
+   "app in urdu",
+   "urdu interface"
   ],
   "answer": "The screens are in English. This assistant understands Roman Urdu questions and answers many of them in Roman Urdu. Full Urdu screens may come later.",
   "answer_ur": "Screens English mein hain. Ye assistant Roman Urdu sawal samajhta hai aur kai jawab Roman Urdu mein deta hai.",
@@ -1147,5 +1262,2396 @@
   "answer": "Zakhira has no support inbox inside the app yet. {support} Please say which page you were on and what you did.",
   "answer_ur": "",
   "flag": ""
+ },
+ {
+  "id": "z_what",
+  "category": "Zakat basics",
+  "question": "What is zakat?",
+  "keywords": [
+   "what is zakat",
+   "zakat kya hai",
+   "zakat meaning",
+   "define zakat",
+   "zakat ka matlab",
+   "zakat ki tareef",
+   "zakat kya hota hai"
+  ],
+  "answer": "Zakat is an obligatory yearly charity in Islam. A Muslim whose net wealth stays above the nisab for a lunar year gives 2.5% of it to eligible people. It is one of the five pillars of Islam.",
+  "answer_ur": "Zakat Islam mein farz saalana sadaqah hai. Jis Muslim ki net wealth ek Hijri saal tak nisab se zyada rahe wo apni wealth ka 2.5% mustahiq logon ko deta hai. Ye Islam ke paanch arkaan mein se ek hai.",
+  "flag": "",
+  "links": [
+   [
+    "Qur'an 2:43",
+    "https://quran.com/2/43"
+   ]
+  ]
+ },
+ {
+  "id": "z_important",
+  "category": "Zakat basics",
+  "question": "Why is zakat important in Islam?",
+  "keywords": [
+   "why zakat important",
+   "zakat important",
+   "importance of zakat",
+   "zakat ki ahmiyat",
+   "zakat kyun zaroori",
+   "zakat kyun farz",
+   "why pay zakat",
+   "benefits of zakat",
+   "zakat ke faide",
+   "purifies wealth",
+   "why is zakat obligatory",
+   "why do muslims pay zakat",
+   "why muslims pay zakat",
+   "why do we pay zakat",
+   "why give zakat",
+   "reason for zakat",
+   "purpose of zakat",
+   "zakat ka maqsad",
+   "zakat kyun dete hain",
+   "reason behind zakat",
+   "importance behind zakat",
+   "why give zakat",
+   "zakat ki wajah",
+   "zakat kyun dete hain",
+   "zakat kyun di jati hai"
+  ],
+  "answer": "Zakat is one of the five pillars of Islam, so paying it is an act of worship and obedience to Allah. Scholars also describe it as purifying a person's wealth and heart, helping the poor and needy, and spreading wealth more fairly in society.",
+  "answer_ur": "Zakat Islam ke paanch arkaan mein se hai, is liye ye ibadat hai. Ulama kehte hain ke ye maal aur dil ko paak karti hai, gharibon aur zaroorat mandon ki madad karti hai aur samaj mein maal ki munsifana taqseem karti hai.",
+  "flag": ""
+ },
+ {
+  "id": "z_whopays",
+  "category": "Zakat basics",
+  "question": "Who has to pay zakat?",
+  "keywords": [
+   "who must pay zakat",
+   "who has to pay",
+   "zakat kis par farz",
+   "zakat kis pe farz",
+   "who is eligible to pay",
+   "is zakat compulsory",
+   "zakat farz hai",
+   "zakat kis ko deni chahiye",
+   "is zakat farz",
+   "zakat kis kis par farz hai",
+   "zakat kis par",
+   "farz hai",
+   "is paying zakat mandatory",
+   "zakat mandatory",
+   "zakat compulsory for every muslim",
+   "every muslim zakat",
+   "zakat on every muslim",
+   "is zakat farz on every muslim",
+   "zakat farz for all"
+  ],
+  "answer": "Generally zakat is due on a Muslim adult of sound mind whose net wealth is at or above the nisab and has been held for a lunar year, after basic needs and debts. Scholars differ on some details, so ask your scholar about your case.",
+  "answer_ur": "Aam taur par zakat us aaqil baligh Muslim par farz hai jis ki net wealth nisab ke barabar ya zyada ho aur us par ek Hijri saal guzar jaye. Tafseel mein ikhtilaf hai, scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_receive",
+  "category": "Zakat basics",
+  "question": "Who can receive zakat?",
+  "keywords": [
+   "who can receive zakat",
+   "who can get zakat",
+   "zakat kis ko de",
+   "zakat kis ko dein",
+   "mustahiq",
+   "zakat recipients",
+   "eligible for zakat",
+   "zakat lene wale",
+   "zakat kis ko di ja sakti hai",
+   "who can i give zakat to",
+   "poor neighbour",
+   "poor neighbor",
+   "give zakat to neighbour",
+   "zakat to neighbour",
+   "zakat to charity",
+   "zakat to orphanage",
+   "zakat to madrasa",
+   "zakat to ngo",
+   "zakat to a poor person",
+   "gareeb ko zakat",
+   "to whom give zakat",
+   "whom to give zakat",
+   "who to give zakat to",
+   "kisko zakat dein",
+   "zakat kisko",
+   "who give zakat",
+   "kis ko zakat dena",
+   "zakat kis ko nahi de sakte",
+   "who cannot receive zakat",
+   "zakat kis ko nahi di ja sakti"
+  ],
+  "answer": "The Qur'an (9:60) lists eight categories: the poor, the needy, those who collect zakat, those whose hearts are to be reconciled, freeing captives, those in debt, in the cause of Allah, and the traveler in need. Zakat generally cannot go to your own parents, grandparents, children, grandchildren or spouse. Scholars differ on details.",
+  "answer_ur": "Quran (9:60) mein aath qisam ke log hain: fuqara, masakeen, zakat jama karne wale, tALif-e-qalb, gardan chhurana, qarzdar, fi sabilillah aur musafir. Aam taur par apne walidain, dada dadi, aulad aur biwi/shohar ko zakat nahi di ja sakti. Tafseel scholar se poochein.",
+  "flag": "scholar",
+  "links": [
+   [
+    "Qur'an 9:60",
+    "https://quran.com/9/60"
+   ]
+  ]
+ },
+ {
+  "id": "z_relative",
+  "category": "Zakat basics",
+  "question": "Can I give zakat to my relatives?",
+  "keywords": [
+   "zakat to relatives",
+   "give zakat to sister",
+   "give zakat to brother",
+   "zakat rishtedar",
+   "zakat relatives",
+   "zakat to my mother",
+   "zakat to my father",
+   "zakat to my parents",
+   "zakat to family",
+   "zakat apne rishtedaron ko",
+   "zakat to my sister",
+   "zakat to my brother",
+   "zakat to my relatives",
+   "zakat to my cousin",
+   "zakat to my aunt",
+   "zakat to my uncle",
+   "give zakat to my sister",
+   "give zakat to my brother",
+   "zakat to my niece",
+   "zakat to my nephew",
+   "zakat apni behan ko",
+   "zakat apne bhai ko",
+   "relatives zakat",
+   "zakat to siblings"
+  ],
+  "answer": "Poor relatives such as siblings, nieces, nephews and cousins may generally receive zakat, and helping them is often encouraged. Zakat generally cannot go to your parents, grandparents, children, grandchildren or spouse. Please confirm your case with a scholar.",
+  "answer_ur": "Gareeb rishtedar jaise bhai behan, bhanje bhatije aur cousins ko aam taur par zakat di ja sakti hai. Walidain, dada dadi, aulad aur biwi/shohar ko nahi. Apna masla scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_when",
+  "category": "Zakat basics",
+  "question": "When is zakat due, and can I pay early?",
+  "keywords": [
+   "when is zakat due",
+   "when to pay zakat",
+   "zakat kab deni",
+   "pay zakat early",
+   "advance zakat",
+   "zakat ramadan",
+   "zakat kab farz",
+   "zakat in ramadan",
+   "zakat kab dein",
+   "zakat kab dena",
+   "zakat kab dena chahiye",
+   "zakat kab ada karni",
+   "before ramadan zakat",
+   "pay zakat before ramadan",
+   "zakat kab de"
+  ],
+  "answer": "Zakat is due when your wealth has stayed above the nisab for one lunar year. Many scholars allow paying in advance, and many people pay in Ramadan. Your next due date is shown on the Dashboard and in Reminders.",
+  "answer_ur": "Zakat tab farz hoti hai jab wealth ek Hijri saal tak nisab se zyada rahe. Kai ulama advance ada karne ki ijazat dete hain aur bohat se log Ramadan mein dete hain. Agli tareekh Dashboard aur Reminders mein hai.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_rate",
+  "category": "Zakat basics",
+  "question": "Why is the zakat rate 2.5%?",
+  "keywords": [
+   "why 2.5",
+   "2.5 percent",
+   "2.5%",
+   "one fortieth",
+   "1/40",
+   "zakat rate",
+   "zakat kitne percent",
+   "zakat kitna percent",
+   "zakat ka rate",
+   "rate of zakat",
+   "zakat percentage",
+   "zakat percent",
+   "what percent",
+   "percentage of zakat",
+   "rate calculated",
+   "zakat calculated at",
+   "what rate is zakat",
+   "kitne percent zakat"
+  ],
+  "answer": "2.5% (one fortieth) is the standard rate scholars apply to cash, savings, gold, silver and trade goods. Agriculture and livestock have different rules that the app does not cover.",
+  "answer_ur": "2.5% (yani 1/40) cash, bachat, sone, chandi aur tijarati maal par standard rate hai. Kheti aur janwaron ke ahkam alag hain jo app mein nahi hain.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_wealth",
+  "category": "Zakat basics",
+  "question": "What kinds of wealth are zakatable?",
+  "keywords": [
+   "zakatable",
+   "what wealth zakat",
+   "which assets zakat",
+   "kis cheez par zakat",
+   "zakat kin cheezon par",
+   "assets for zakat",
+   "wealth subject to zakat",
+   "zakat kis maal par"
+  ],
+  "answer": "Commonly: cash and savings, gold and silver, business stock and goods held for trade, shares and funds (scholars discuss details), and money owed to you that you expect to receive. Personal-use items such as the home you live in are generally not included. Agriculture and livestock have separate rules the app does not cover.",
+  "answer_ur": "Aam taur par: cash aur bachat, sona chandi, tijarati maal aur dukaan ka stock, shares aur funds (tafseel mein ikhtilaf), aur wo qarz jo wapas milna hai. Zaati istemal ki cheezein jaise rehne ka ghar aam taur par shamil nahi. Kheti aur janwaron ke ahkam alag hain.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_salary",
+  "category": "Zakat basics",
+  "question": "Is zakat due on my salary?",
+  "keywords": [
+   "zakat on salary",
+   "salary zakat",
+   "tankhwah par zakat",
+   "tankhwah",
+   "income zakat",
+   "zakat on savings",
+   "salary par zakat",
+   "job zakat"
+  ],
+  "answer": "Salary you have already spent is not counted. What remains as cash or bank savings counts as wealth, and if your net wealth is above the nisab for a lunar year, zakat applies. Add your savings in Assets and the app does the calculation. Scholars differ on the timing for monthly income, so ask yours.",
+  "answer_ur": "Jo tankhwah kharch ho gayi wo shamil nahi. Jo cash ya bank mein bachi hai wo wealth hai, aur agar net wealth ek saal tak nisab se zyada rahe to zakat lagti hai. Assets mein bachat likhein, baqi hisaab app karti hai.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_shares",
+  "category": "Zakat basics",
+  "question": "Is zakat due on shares and funds?",
+  "keywords": [
+   "zakat on shares",
+   "shares zakat",
+   "stocks zakat",
+   "mutual funds zakat",
+   "funds zakat",
+   "psx zakat",
+   "shares par zakat",
+   "stock par zakat"
+  ],
+  "answer": "Scholars discuss how to value shares for zakat, for example shares held for trading compared with long-term holdings. Add their current value as 'Shares / funds' in Assets for a simple estimate, and confirm the method with your scholar.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_sadaqah",
+  "category": "Zakat basics",
+  "question": "What is the difference between zakat and sadaqah?",
+  "keywords": [
+   "zakat vs sadaqah",
+   "difference between zakat and sadaqah",
+   "zakat sadaqah farq",
+   "sadaqah kya hai",
+   "what is sadaqah",
+   "zakat aur sadaqah mein farq",
+   "fard and sunnah charity",
+   "obligatory and voluntary charity",
+   "farz aur nafil sadaqah",
+   "fard charity",
+   "nafil charity"
+  ],
+  "answer": "Zakat is obligatory, has a fixed rate and conditions (nisab and a lunar year), and goes to specific categories. Sadaqah is voluntary, can be any amount and can go to anyone in need.",
+  "answer_ur": "Zakat farz hai, is ka rate aur shara'it (nisab aur Hijri saal) muqarrar hain. Sadaqah apni marzi se hota hai, kisi bhi miqdar mein aur kisi zaroorat mand ko diya ja sakta hai.",
+  "flag": ""
+ },
+ {
+  "id": "z_fitranediff",
+  "category": "Zakat basics",
+  "question": "What is the difference between fitrana and zakat?",
+  "keywords": [
+   "fitrana vs zakat",
+   "difference fitrana zakat",
+   "fitrana aur zakat mein farq",
+   "fitrana zakat farq"
+  ],
+  "answer": "Fitrana is a fixed amount per person paid before the Eid ul Fitr prayer. Zakat is a yearly percentage of your wealth above the nisab. They are separate obligations.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_unpaid",
+  "category": "Zakat basics",
+  "question": "What if I did not pay zakat in past years?",
+  "keywords": [
+   "unpaid zakat",
+   "past zakat",
+   "missed zakat",
+   "pichli zakat",
+   "zakat nahi di",
+   "qaza zakat",
+   "previous years zakat",
+   "purani zakat"
+  ],
+  "answer": "Scholars generally say unpaid zakat remains owed and should be paid as soon as possible. The app calculates the current year only, so ask your scholar how to work out past years. You can record any payment in Giving.",
+  "answer_ur": "Ulama aam taur par kehte hain ke baqi zakat zimme rehti hai aur jald ada karni chahiye. App sirf maujooda saal ka hisaab karti hai, guzashta saalon ke liye scholar se poochein. Ada ki hui rakam Giving mein likh sakte hain.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_riba",
+  "category": "Zakat basics",
+  "question": "What is riba?",
+  "keywords": [
+   "what is riba",
+   "riba kya hai",
+   "interest haram",
+   "sood",
+   "riba meaning",
+   "what is interest in islam"
+  ],
+  "answer": "Riba is interest, or any guaranteed extra on a loan. Islamic finance uses trade, leasing and profit sharing instead. Look for products approved by a Shariah board.",
+  "answer_ur": "Riba sood ko kehte hain, ya qarz par kisi bhi tai-shuda izafe ko. Islamic finance mein tijarat, ijara aur sharakat istemal hoti hai. Shariah board se manzoor products dekhein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_howpay",
+  "category": "Zakat basics",
+  "question": "How do I pay my zakat?",
+  "keywords": [
+   "how to pay zakat",
+   "zakat kaise dun",
+   "zakat kaise ada karun",
+   "zakat dene ka tareeqa",
+   "how to give zakat",
+   "how do i pay zakat",
+   "how can i pay zakat",
+   "where to pay zakat",
+   "zakat kahan dun",
+   "zakat kahan dein"
+  ],
+  "answer": "Zakhira does not take payments. Pay your zakat yourself to eligible people or a trusted organization, with the intention that it is zakat. Then record it in Giving so your Remaining amount updates.",
+  "answer_ur": "Zakhira payment nahi leti. Zakat aap khud mustahiq logon ya kisi mo'tabar idaray ko zakat ki niyyat se dein, phir Giving mein likh dein taake Remaining update ho jaye.",
+  "flag": ""
+ },
+ {
+  "id": "a_free",
+  "category": "Zakat basics",
+  "question": "Is Zakhira free?",
+  "keywords": [
+   "is it free",
+   "free app",
+   "price",
+   "cost",
+   "subscription",
+   "kitne ka hai",
+   "free hai",
+   "paid app"
+  ],
+  "answer": "This version of Zakhira has no payment or subscription.",
+  "answer_ur": "Zakhira ke is version mein koi payment ya subscription nahi hai.",
+  "flag": ""
+ },
+ {
+  "id": "z_consequence",
+  "category": "Zakat basics",
+  "question": "What happens if I do not pay zakat?",
+  "keywords": [
+   "dont pay zakat",
+   "do not pay zakat",
+   "not pay zakat",
+   "if i dont pay zakat",
+   "zakat na di",
+   "zakat na dene",
+   "skip zakat",
+   "zakat nahi dungi",
+   "zakat nahi dunga"
+  ],
+  "answer": "Zakat is an obligation, and scholars strongly warn against neglecting it. Unpaid zakat generally remains owed and should be paid as soon as possible. For guidance on your situation, please ask a qualified scholar.",
+  "answer_ur": "Zakat farz hai aur ulama is ko nazar-andaz karne se sakhti se mana karte hain. Baqi zakat aam taur par zimme rehti hai aur jald ada karni chahiye. Apne haal ke liye scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_installments",
+  "category": "Zakat basics",
+  "question": "Can I pay zakat in installments?",
+  "keywords": [
+   "installments",
+   "instalments",
+   "pay zakat in parts",
+   "zakat in parts",
+   "qiston mein zakat",
+   "zakat kisht",
+   "zakat kishton mein",
+   "pay zakat monthly"
+  ],
+  "answer": "Many scholars allow zakat to be paid in parts, and paying early or throughout the year is also permitted by many. It is better not to delay without a reason once it is due. Record each payment in Giving and ask your scholar about your case.",
+  "answer_ur": "Kai ulama zakat ko hisson mein ada karne ki ijazat dete hain. Farz hone ke baad bila wajah der na karein. Har payment Giving mein likhein aur scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_masjid",
+  "category": "Zakat basics",
+  "question": "Can zakat be given to a mosque or used for projects?",
+  "keywords": [
+   "zakat to masjid",
+   "zakat to mosque",
+   "give zakat to a masjid",
+   "zakat masjid",
+   "zakat for building",
+   "zakat for projects",
+   "zakat masjid mein"
+  ],
+  "answer": "Zakat must go to the categories named in the Qur'an (9:60). Many scholars say it cannot be used to build a mosque or fund general projects, although views on some causes differ. Sadaqah can be used for such things. Please ask your scholar.",
+  "answer_ur": "Zakat unhi logon ko di jati hai jo Quran (9:60) mein bataye gaye hain. Kai ulama kehte hain ke masjid ki tameer ya aam projects par zakat nahi lag sakti, jabke sadaqah lag sakta hai. Scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_business",
+  "category": "Zakat basics",
+  "question": "Is zakat due on business stock?",
+  "keywords": [
+   "zakat on business",
+   "business zakat",
+   "zakat on stock",
+   "inventory zakat",
+   "zakat on shop",
+   "dukaan par zakat",
+   "tijarat zakat",
+   "zakat on inventory",
+   "business inventory zakat",
+   "zakat on trade goods"
+  ],
+  "answer": "Goods held for sale, cash and money owed to the business are generally counted as zakatable wealth, and business debts due are deducted. Add stock as 'Business inventory' in Assets (at its current value) and receivables in Qarz. Scholars differ on valuation details, so confirm with yours.",
+  "answer_ur": "Bechne ke liye rakha maal, cash aur wo qarz jo business ko milna hai aam taur par zakatable hain, aur business ke qarz minus hote hain. Assets mein stock 'Business inventory' mein likhein aur receivables Qarz mein. Tafseel scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_bankacct",
+  "category": "Zakat basics",
+  "question": "Is zakat due on money in a bank account?",
+  "keywords": [
+   "zakat on bank",
+   "bank account zakat",
+   "savings account zakat",
+   "bank par zakat",
+   "bank account par zakat",
+   "zakat on savings account",
+   "bank savings zakat",
+   "zakat bank account par",
+   "bank account par hoti",
+   "bank mein zakat",
+   "zakat bank account",
+   "bank ki raqam par zakat",
+   "bank balance zakat"
+  ],
+  "answer": "Yes, money in bank accounts counts as cash wealth. Add it as 'Bank balance' in Assets. If your bank already deducts zakat, see the question about bank deductions.",
+  "answer_ur": "Haan, bank account ki raqam cash wealth mein shamil hoti hai. Assets mein 'Bank balance' likhein. Bank khud zakat kaat leta ho to bank deduction wala sawal dekhein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_rent",
+  "category": "Zakat basics",
+  "question": "Is zakat due on property or rental income?",
+  "keywords": [
+   "rental income zakat",
+   "zakat on rent",
+   "zakat on rental property",
+   "kiraye par zakat",
+   "property zakat",
+   "plot zakat",
+   "zakat on plot",
+   "zakat on property",
+   "zakat on rental income"
+  ],
+  "answer": "Rent you have received and saved counts as wealth. Property held for sale counts too (add it as 'Property for trade'), while a home you live in is generally not included. Scholars discuss details for rental buildings, so please ask yours.",
+  "answer_ur": "Jo kiraya mil kar bacha hai wo wealth mein shamil hai. Bechne ke liye rakhi property bhi shamil hai ('Property for trade'), rehne wala ghar aam taur par nahi. Kiraye ki imaraton ki tafseel scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_loansgiven",
+  "category": "Zakat basics",
+  "question": "Is zakat due on loans I gave to others?",
+  "keywords": [
+   "zakat on loans i gave",
+   "loans given zakat",
+   "money lent zakat",
+   "udhaar diya zakat",
+   "zakat on receivables",
+   "receivables zakat",
+   "udhaar par zakat",
+   "zakat on money lent",
+   "owes me money",
+   "owe me",
+   "owes me",
+   "someone owes me",
+   "money owed to me zakat",
+   "borrowed from me",
+   "he owes me",
+   "she owes me",
+   "friend owes me",
+   "udhaar wapas milna"
+  ],
+  "answer": "Loans you expect to get back are generally counted as wealth. Record them as 'Owed to me' in Qarz and the app adds them. For loans that may not be repaid, scholars differ, so please ask yours.",
+  "answer_ur": "Jo qarz wapas milne ki umeed ho wo aam taur par wealth mein shamil hota hai. Qarz page par 'Owed to me' likhein, app khud jor degi. Jo wapas na milne wala ho uske liye scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "v_where",
+  "category": "Privacy and security",
+  "question": "Where is my data stored?",
+  "keywords": [
+   "where is my data",
+   "data kahan",
+   "data kahan save",
+   "data storage",
+   "data stored",
+   "mera data kahan"
+  ],
+  "answer": "In the current version your data is kept in a file on the app's hosting server, not on your phone. A secure database is planned. Download your reports regularly.",
+  "answer_ur": "Is version mein aap ka data app ki hosting server ki ek file mein hota hai, aap ke phone mein nahi. Secure database aage aayega. Reports download karte rahein.",
+  "flag": ""
+ },
+ {
+  "id": "z_pillars",
+  "category": "Zakat basics",
+  "question": "What are the five pillars of Islam?",
+  "keywords": [
+   "five pillars",
+   "pillars of islam",
+   "arkan e islam",
+   "islam ke arkan",
+   "panch arkan",
+   "5 pillars"
+  ],
+  "answer": "The five pillars are the declaration of faith (Shahada), prayer (Salah), zakat, fasting in Ramadan (Sawm) and pilgrimage to Makkah (Hajj) for those who are able.",
+  "answer_ur": "Islam ke paanch arkaan: kalima shahadat, namaz, zakat, Ramadan ke roze aur istita'at ho to Hajj.",
+  "flag": ""
+ },
+ {
+  "id": "z_quran",
+  "category": "Zakat basics",
+  "question": "What does the Qur'an say about zakat?",
+  "keywords": [
+   "quran zakat",
+   "quran about zakat",
+   "zakat in quran",
+   "zakat quran mein",
+   "ayat zakat",
+   "zakat verses",
+   "zakat ayat",
+   "quranic verses zakat"
+  ],
+  "answer": "Zakat is mentioned many times in the Qur'an, often together with prayer, for example in 2:43. Verse 9:60 lists who may receive it, and 9:103 speaks of taking charity from wealth to purify and cleanse. Read the verses with a trusted translation and explanation.",
+  "answer_ur": "Quran mein zakat ka zikr kai jagah hai, aksar namaz ke saath, jaise 2:43. Aayat 9:60 mein mustahiqeen aur 9:103 mein maal ko paak karne wale sadaqah ka zikr hai.",
+  "flag": "",
+  "links": [
+   [
+    "Qur'an 2:43",
+    "https://quran.com/2/43"
+   ],
+   [
+    "Qur'an 9:60",
+    "https://quran.com/9/60"
+   ],
+   [
+    "Qur'an 9:103",
+    "https://quran.com/9/103"
+   ]
+  ]
+ },
+ {
+  "id": "z_word",
+  "category": "Zakat basics",
+  "question": "What does the word zakat mean?",
+  "keywords": [
+   "meaning of zakat word",
+   "zakat word meaning",
+   "zakat lafz",
+   "zakat ke maani",
+   "zakat lafzi maana",
+   "origin of zakat"
+  ],
+  "answer": "In Arabic, zakat is commonly understood to carry the meanings of purification and growth. In Islamic law it means the obligatory share of wealth paid to eligible people.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "z_hawl",
+  "category": "Zakat basics",
+  "question": "What is hawl (one lunar year)?",
+  "keywords": [
+   "hawl",
+   "haul",
+   "lunar year condition",
+   "saal guzarna",
+   "ek saal guzarna",
+   "wealth for one year",
+   "one year condition",
+   "zakat year start",
+   "when does zakat year start",
+   "start of zakat year",
+   "zakat saal kab shuru",
+   "zakat year"
+  ],
+  "answer": "Hawl is the condition that wealth stays at or above the nisab for one full lunar year before zakat is due. In the Hanafi view the nisab is looked at at the start and end of the year, so ups and downs in between do not restart it. Other schools differ in details, so ask your scholar.",
+  "answer_ur": "Hawl ka matlab hai ke wealth ek poora Hijri saal nisab ke barabar ya zyada rahe. Hanafi nuqta-e-nazar mein saal ke shuru aur aakhir mein nisab dekha jata hai. Doosre madahib mein tafseel mukhtalif hai.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_fluctuate",
+  "category": "Zakat basics",
+  "question": "What if my money goes up and down during the year?",
+  "keywords": [
+   "wealth fluctuates",
+   "money goes up and down",
+   "balance changes during year",
+   "savings change during year",
+   "paise kam zyada hote rehte hain",
+   "nisab during year",
+   "amount changes during year"
+  ],
+  "answer": "In the Hanafi view the nisab must be held at the start and end of the year, and changes in between do not matter. Other schools look at wealth at other points. Follow the method your scholar recommends and enter your wealth on your zakat date.",
+  "answer_ur": "Hanafi nuqta-e-nazar mein saal ke shuru aur aakhir mein nisab hona kaafi hai, darmiyan ka ghatna barhna ahem nahi. Apne scholar ka bataya hua tareeqa istemal karein aur zakat ki tareekh par wealth likhein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_haram",
+  "category": "Zakat basics",
+  "question": "Do I pay zakat on haram income?",
+  "keywords": [
+   "haram income zakat",
+   "haram money zakat",
+   "haram kamai zakat",
+   "zakat on haram",
+   "interest money zakat",
+   "haram paise zakat"
+  ],
+  "answer": "Zakat does not make forbidden money clean. Scholars generally say wealth gained in a forbidden way should be removed from your possession, for example by giving it to the poor without expecting reward, and not used as zakat. Please ask your scholar what to do in your case.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_child_wealth",
+  "category": "Zakat basics",
+  "question": "Is zakat due on a child's wealth?",
+  "keywords": [
+   "child wealth zakat",
+   "zakat on children's savings",
+   "bachon ke paise zakat",
+   "minor wealth zakat",
+   "zakat on kids money",
+   "bacchon ki zakat",
+   "zakat on child savings",
+   "zakat on minors"
+  ],
+  "answer": "Scholars differ. Many (Maliki, Shafi'i, Hanbali) say zakat is due on a child's wealth and the guardian pays it, while the Hanafi school generally says it is not obligatory on a minor's wealth. Ask your scholar which view you follow.",
+  "answer_ur": "Ulama mein ikhtilaf hai. Maliki, Shafi'i aur Hanbali kehte hain ke bachay ke maal par zakat hai aur sarparast ada karega, Hanafi aam taur par kehte hain ke naaligh ke maal par farz nahi. Scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_goldbars",
+  "category": "Zakat basics",
+  "question": "Is zakat due on gold bars, coins or investment gold?",
+  "keywords": [
+   "gold bars zakat",
+   "gold coins zakat",
+   "investment gold zakat",
+   "biscuit gold zakat",
+   "digital gold zakat",
+   "sone ke biscuit",
+   "gold bar",
+   "gold coin zakat"
+  ],
+  "answer": "Yes. Gold held as bars, coins or savings is zakatable wealth. Enter its weight in Gold (grams) in Assets.",
+  "answer_ur": "",
+  "flag": "",
+  "page": 1
+ },
+ {
+  "id": "z_cashhome",
+  "category": "Zakat basics",
+  "question": "Is zakat due on cash kept at home?",
+  "keywords": [
+   "cash at home zakat",
+   "ghar mein rakhi cash zakat",
+   "home cash zakat",
+   "cash in hand zakat",
+   "naqad zakat",
+   "cash in hand",
+   "ghar mein paisa zakat"
+  ],
+  "answer": "Yes. Cash in your hand or at home counts as wealth just like bank balances. Add it as Cash in Assets.",
+  "answer_ur": "Haan, ghar mein rakhi cash bhi bank ki tarah wealth mein shamil hai. Assets mein Cash likhein.",
+  "flag": "",
+  "page": 1
+ },
+ {
+  "id": "z_foreign",
+  "category": "Zakat calculation",
+  "question": "How do I include foreign currency or overseas assets?",
+  "keywords": [
+   "foreign currency zakat",
+   "dollars zakat",
+   "dollar zakat",
+   "riyal zakat",
+   "pound zakat",
+   "overseas assets zakat",
+   "abroad property zakat",
+   "usd zakat",
+   "foreign money",
+   "dirham zakat",
+   "foreign currency"
+  ],
+  "answer": "Foreign currency and assets abroad are zakatable like other wealth. Convert them to rupees at today's exchange rate and add the total as Cash or Bank balance. The app uses rupees only for now.",
+  "answer_ur": "Foreign currency aur bahar ke assets bhi zakatable hain. Aaj ke exchange rate se rupay mein badal kar Cash ya Bank balance mein likhein.",
+  "flag": "scholar",
+  "page": 1
+ },
+ {
+  "id": "z_overseas",
+  "category": "Who can receive zakat",
+  "question": "I live abroad. Where should I pay zakat?",
+  "keywords": [
+   "overseas zakat",
+   "pay zakat abroad",
+   "zakat from abroad",
+   "overseas pakistani zakat",
+   "zakat pakistan mein dun",
+   "zakat bahar se",
+   "living abroad zakat",
+   "zakat in another country",
+   "live abroad",
+   "live in dubai",
+   "live in uae",
+   "live in saudi",
+   "live in uk",
+   "live in usa",
+   "live in america",
+   "i live abroad",
+   "settled abroad",
+   "pardes",
+   "dubai",
+   "abroad",
+   "overseas",
+   "living overseas"
+  ],
+  "answer": "Scholars differ: many prefer paying where the wealth is held or where you live, while others allow sending it to needy relatives or communities in another country. Choose a trusted recipient or organization and ask your scholar.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_crypto",
+  "category": "Zakat basics",
+  "question": "Is zakat due on cryptocurrency?",
+  "keywords": [
+   "crypto zakat",
+   "bitcoin zakat",
+   "cryptocurrency zakat",
+   "digital currency zakat",
+   "crypto"
+  ],
+  "answer": "Scholars differ on whether cryptocurrency is permissible. Those who allow holding it generally treat it as wealth or trade goods and apply zakat on its market value. The app has no crypto type yet, so ask your scholar before including it.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_provident",
+  "category": "Zakat basics",
+  "question": "Is zakat due on provident fund or pension?",
+  "keywords": [
+   "provident fund zakat",
+   "pension zakat",
+   "gratuity zakat",
+   "pf zakat",
+   "ep fund zakat",
+   "provident fund"
+  ],
+  "answer": "Scholars discuss whether zakat is due while the money is not yet in your hands. Many say it becomes due once you can actually receive or freely access it, while others differ. Ask your scholar.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_prize",
+  "category": "Zakat basics",
+  "question": "Is zakat due on prize bonds?",
+  "keywords": [
+   "prize bond zakat",
+   "prize bonds",
+   "prize bond",
+   "inami bond",
+   "prize bond halal"
+  ],
+  "answer": "If you hold prize bonds, their face value is generally counted as wealth for zakat. Scholars also discuss whether prize bonds are permissible at all, so please ask your scholar about both.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_joint",
+  "category": "Zakat calculation",
+  "question": "How do I pay zakat on a joint account?",
+  "keywords": [
+   "joint account zakat",
+   "joint savings zakat",
+   "shared account zakat",
+   "husband wife joint account zakat",
+   "joint account"
+  ],
+  "answer": "Each owner generally pays zakat on their own share of the money. Add only your own share to Assets.",
+  "answer_ur": "",
+  "flag": "",
+  "page": 1
+ },
+ {
+  "id": "z_loans_deduct",
+  "category": "Zakat calculation",
+  "question": "Can I deduct a car, house or credit card loan from my wealth?",
+  "keywords": [
+   "mortgage zakat",
+   "car loan zakat",
+   "credit card debt zakat",
+   "home loan zakat",
+   "deduct loan zakat",
+   "installment loan zakat",
+   "kist zakat",
+   "ghar ki kist",
+   "deduct debt car loan"
+  ],
+  "answer": "Scholars differ. Many deduct debts that are due now, such as instalments currently payable. Some deduct the full outstanding balance, and some allow no deduction for long-term loans. The app deducts the debts you enter in Qarz, so enter only the amount your scholar says to deduct.",
+  "answer_ur": "Ulama mein ikhtilaf hai. Bohat se ulama sirf wo qist minus karte hain jo abhi ada karni ho, kuch poora baqi qarz minus karte hain. App Qarz mein likhe hue qarz minus karti hai, is liye wohi likhein jo scholar bataye.",
+  "flag": "scholar",
+  "page": 5
+ },
+ {
+  "id": "z_bank_pk",
+  "category": "Zakat calculation",
+  "question": "Do banks in Pakistan deduct zakat automatically?",
+  "keywords": [
+   "bank zakat deduction pakistan",
+   "1st ramadan deduction",
+   "ramadan zakat deduction",
+   "bank zakat kat jati hai",
+   "zakat katti hai bank",
+   "zakat ordinance",
+   "zakat deduction",
+   "zakat kat jati hai",
+   "bank se zakat katna",
+   "bank cut zakat",
+   "bank deduct zakat",
+   "bank deducts zakat",
+   "bank cuts zakat",
+   "zakat cut",
+   "zakat deduct",
+   "ramadan bank",
+   "bank zakat ramadan"
+  ],
+  "answer": "Under the Zakat and Ushr Ordinance, 1980, banks deduct zakat at source on the first of Ramadan from certain account types of Muslim account holders, and the government announces the nisab each year. Details and exemption procedures are set by law and by your bank, so check with your bank and your scholar.",
+  "answer_ur": "Zakat and Ushr Ordinance 1980 ke tahat bank Ramadan ki pehli tareekh ko Muslim khata daaron ke kuch qisam ke accounts se zakat kaat lete hain. Tafseel bank aur scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_govt_counts",
+  "category": "Zakat calculation",
+  "question": "Does government-deducted zakat count as my zakat?",
+  "keywords": [
+   "government zakat counts",
+   "deducted zakat counts",
+   "bank deducted zakat enough",
+   "kati hui zakat kaafi",
+   "zakat kat gayi to kya ada",
+   "does bank deduction count"
+  ],
+  "answer": "Scholars differ on whether the deduction fulfills your obligation. A careful approach many people follow is to work out their own zakat, count the deducted amount as already given if their scholar agrees, and pay any difference themselves. Record the deducted amount in Giving as Zakat.",
+  "answer_ur": "",
+  "flag": "scholar",
+  "page": 7
+ },
+ {
+  "id": "z_gold_purity",
+  "category": "Zakat calculation",
+  "question": "How do I count 22k or 21k gold?",
+  "keywords": [
+   "22k gold zakat",
+   "21k gold zakat",
+   "gold purity zakat",
+   "karat gold zakat",
+   "18k",
+   "pure gold weight",
+   "khalis sona",
+   "24k gold"
+  ],
+  "answer": "Zakat is on the pure gold content. Pure weight = total weight x karat / 24, so 10 g of 22k gold is about 9.17 g of pure gold. Some scholars count the whole weight at the rate for its karat. Ask your scholar and enter the grams accordingly.",
+  "answer_ur": "",
+  "flag": "scholar",
+  "page": 1
+ },
+ {
+  "id": "z_gold_value",
+  "category": "Zakat calculation",
+  "question": "Which price should I use for my gold and silver?",
+  "keywords": [
+   "gold price zakat",
+   "which rate gold",
+   "sarafa rate",
+   "gold rate kahan se",
+   "market rate zakat",
+   "where to find gold rate",
+   "gold rate kahan milega",
+   "gold rate for zakat",
+   "silver rate for zakat",
+   "which gold rate",
+   "which rate to use"
+  ],
+  "answer": "Use the current market rate per gram, ideally what a jeweler would pay you today for the same purity. You can get it from a local jeweler or a bullion association website on your zakat date. Enter it on the Zakat page.",
+  "answer_ur": "Aaj ka market rate per gram istemal karein, behtar hai wo rate jo jeweller aaj usi purity ke liye dega. Apne jeweller ya bullion association ki website se zakat ki tareekh par lein aur Zakat page par likhein.",
+  "flag": "",
+  "page": 2
+ },
+ {
+  "id": "z_nisab_both",
+  "category": "Zakat basics",
+  "question": "What is the nisab for gold and silver?",
+  "keywords": [
+   "gold nisab",
+   "silver nisab",
+   "7.5 tola",
+   "52.5 tola",
+   "nisab tola",
+   "nisab in grams",
+   "nisab kitna hai",
+   "nisab ki miqdar",
+   "nisab amount",
+   "gold in tola",
+   "gold tola",
+   "nisab in tola",
+   "how many tola nisab"
+  ],
+  "answer": "Commonly cited values are 87.48 g (7.5 tola) of gold and 612.36 g (52.5 tola) of silver. Many Hanafi scholars apply the silver nisab to cash and mixed wealth because it benefits the poor more, and the app does the same. Ask your scholar which applies to you.",
+  "answer_ur": "Aam taur par 87.48 gram (7.5 tola) sona aur 612.36 gram (52.5 tola) chandi nisab batayi jati hai. Bohat se Hanafi ulama cash aur mili-juli wealth ke liye chandi ka nisab lete hain aur app bhi yehi karti hai.",
+  "flag": "scholar",
+  "page": 2
+ },
+ {
+  "id": "z_example",
+  "category": "Zakat calculation",
+  "question": "Can you give an example of a zakat calculation?",
+  "keywords": [
+   "zakat example",
+   "example of zakat calculation",
+   "zakat ki misaal",
+   "zakat calculation example",
+   "zakat ka example",
+   "example calculation",
+   "misaal"
+  ],
+  "answer": "Example: cash Rs 100,000, bank Rs 400,000, gold 20 g at Rs 30,000 per gram (Rs 600,000), a loan owed to you Rs 50,000, and a debt of Rs 30,000. Net wealth = 1,100,000 + 50,000 - 30,000 = Rs 1,120,000. The nisab at Rs 350 per gram of silver is Rs 214,326, so zakat = 2.5% = Rs 28,000. These rates are only examples.",
+  "answer_ur": "Misaal: cash 100,000, bank 400,000, 20 gram sona (30,000 per gram yani 600,000), logon se lena 50,000, dena 30,000. Net wealth = 1,100,000 + 50,000 - 30,000 = Rs 1,120,000. Nisab (chandi Rs 350 per gram) Rs 214,326, to zakat = 2.5% = Rs 28,000.",
+  "flag": "",
+  "page": 2
+ },
+ {
+  "id": "z_ushr",
+  "category": "Zakat calculation",
+  "question": "What is ushr, and are crops and livestock covered?",
+  "keywords": [
+   "ushr",
+   "zakat on crops",
+   "zakat on agriculture",
+   "kheti zakat",
+   "fasal zakat",
+   "crops zakat",
+   "zakat on harvest",
+   "agriculture zakat",
+   "livestock zakat",
+   "zakat on animals",
+   "cattle zakat",
+   "janwar zakat",
+   "zakat on goats"
+  ],
+  "answer": "Ushr is the due on crops: commonly 10% for rain-fed land and 5% for irrigated land, paid at harvest. Livestock has its own zakat rules too. Zakhira does not cover agriculture or livestock, so please ask your scholar.",
+  "answer_ur": "Ushr fasal ka haq hai: aam taur par barani zameen par 10% aur sairab zameen par 5%, fasal kaatne par. Janwaron ki zakat ke ahkam alag hain. Zakhira kheti aur janwar cover nahi karti, scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_eight",
+  "category": "Who can receive zakat",
+  "question": "What are the eight categories of zakat recipients?",
+  "keywords": [
+   "eight categories zakat",
+   "8 categories zakat",
+   "asnaf",
+   "asnaf e zakat",
+   "categories of zakat",
+   "zakat ke aath masarif",
+   "masarif e zakat",
+   "8 asnaf"
+  ],
+  "answer": "From Qur'an 9:60: (1) the poor, (2) the needy, (3) those employed to collect zakat, (4) those whose hearts are to be reconciled, (5) freeing captives, (6) those in debt, (7) in the cause of Allah, and (8) the traveler in need. Scholars explain each category in detail.",
+  "answer_ur": "Quran 9:60 ke mutabiq: (1) fuqara, (2) masakeen, (3) zakat jama karne wale, (4) tAlif-e-qalb, (5) gardan chhurana, (6) qarzdar, (7) fi sabilillah, (8) musafir.",
+  "flag": "scholar",
+  "links": [
+   [
+    "Qur'an 9:60",
+    "https://quran.com/9/60"
+   ]
+  ]
+ },
+ {
+  "id": "z_poorneedy",
+  "category": "Who can receive zakat",
+  "question": "What is the difference between the poor and the needy?",
+  "keywords": [
+   "faqir miskin",
+   "poor vs needy",
+   "fuqara masakeen",
+   "faqeer aur miskeen mein farq",
+   "difference poor needy",
+   "poor and needy difference"
+  ],
+  "answer": "Both are people in need. Scholars explain the difference in different ways, often saying the poor have almost nothing and the needy have some income that does not cover their needs. Either may receive zakat.",
+  "answer_ur": "",
+  "flag": "scholar",
+  "links": [
+   [
+    "Qur'an 9:60",
+    "https://quran.com/9/60"
+   ]
+  ]
+ },
+ {
+  "id": "z_sayyid",
+  "category": "Who can receive zakat",
+  "question": "Can sayyids or the Prophet's family receive zakat?",
+  "keywords": [
+   "sayyid zakat",
+   "syed zakat",
+   "bani hashim zakat",
+   "ahle bayt zakat",
+   "syed ko zakat",
+   "family of prophet zakat",
+   "sadaat zakat"
+  ],
+  "answer": "Traditionally many scholars say zakat is not given to the Prophet's family (Banu Hashim), who are supported through other means such as sadaqah or gifts, while some contemporary scholars allow it in need. Ask your scholar.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_nonmuslim",
+  "category": "Who can receive zakat",
+  "question": "Can I give zakat to a non-Muslim?",
+  "keywords": [
+   "zakat to non muslim",
+   "zakat non muslim",
+   "gair muslim ko zakat",
+   "zakat christians",
+   "zakat hindu",
+   "zakat to non-muslims",
+   "non muslim zakat"
+  ],
+  "answer": "Most scholars say zakat is for Muslims, while voluntary charity (sadaqah) may be given to any person in need. Some allow it under the category of those whose hearts are to be reconciled. Ask your scholar.",
+  "answer_ur": "Aksar ulama kehte hain ke zakat Muslims ke liye hai, jabke nafli sadaqah kisi bhi zaroorat mand ko diya ja sakta hai. Scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_orphan",
+  "category": "Who can receive zakat",
+  "question": "Can orphans or students receive zakat?",
+  "keywords": [
+   "orphan zakat",
+   "zakat to orphan",
+   "yateem zakat",
+   "student zakat",
+   "zakat for education",
+   "zakat for school fees",
+   "taleem ke liye zakat",
+   "zakat to student",
+   "zakat for fees"
+  ],
+  "answer": "A poor orphan or a student in genuine need can receive zakat. Giving it to the family, or paying fees directly with the family's consent so that they own the benefit, is a common practice. Ask your scholar about the details.",
+  "answer_ur": "Gareeb yateem ya zaroorat mand talib-e-ilm zakat le sakta hai. Khandan ko dena ya unki razamandi se fees seedhi ada karna aam tareeqa hai. Tafseel scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_paydebt",
+  "category": "Who can receive zakat",
+  "question": "Can zakat be used to pay someone's debt?",
+  "keywords": [
+   "zakat pay debt",
+   "zakat for loan repayment",
+   "qarz utarne ke liye zakat",
+   "zakat to clear debt",
+   "zakat for debtors",
+   "gharimin",
+   "zakat for someone's loan"
+  ],
+  "answer": "Yes, people overwhelmed by debt are one of the categories in 9:60, provided the debt was for a lawful need and they cannot repay it. Paying it with the debtor's knowledge is the careful way. Ask your scholar.",
+  "answer_ur": "Haan, qarz mein dube hue log 9:60 ki categories mein hain, shart ye hai ke qarz jaiz zaroorat ke liye ho aur wo ada na kar saken. Scholar se poochein.",
+  "flag": "scholar",
+  "links": [
+   [
+    "Qur'an 9:60",
+    "https://quran.com/9/60"
+   ]
+  ]
+ },
+ {
+  "id": "z_spouse",
+  "category": "Who can receive zakat",
+  "question": "Can a husband or wife give zakat to each other?",
+  "keywords": [
+   "zakat to husband",
+   "zakat to wife",
+   "husband wife zakat",
+   "shohar ko zakat",
+   "biwi ko zakat",
+   "wife give zakat to husband",
+   "zakat between spouses"
+  ],
+  "answer": "A husband generally cannot give zakat to his wife because he is responsible for her support. For a wife giving to a poor husband, scholars differ, with some allowing it and others not. Ask your scholar.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_employee",
+  "category": "Who can receive zakat",
+  "question": "Can I give zakat to my employee or domestic worker?",
+  "keywords": [
+   "zakat to employee",
+   "zakat to maid",
+   "zakat to servant",
+   "naukar ko zakat",
+   "maid ko zakat",
+   "domestic worker zakat",
+   "driver ko zakat",
+   "zakat to worker"
+  ],
+  "answer": "If the worker is eligible (poor and not one of the excluded relatives) they can receive zakat, but it must be a gift and not their wages or a replacement for wages. Ask your scholar.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_cashgoods",
+  "category": "Who can receive zakat",
+  "question": "Can I give food or goods instead of money as zakat?",
+  "keywords": [
+   "zakat in kind",
+   "zakat goods",
+   "zakat food",
+   "ration zakat",
+   "zakat ration",
+   "zakat kapde",
+   "zakat in goods",
+   "zakat ration bag"
+  ],
+  "answer": "Many scholars allow giving goods the recipient needs, as long as they are worth the amount due and the recipient becomes their owner. Cash is simplest. Ask your scholar.",
+  "answer_ur": "",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_charity_choose",
+  "category": "Who can receive zakat",
+  "question": "How do I choose a trustworthy charity for zakat?",
+  "keywords": [
+   "choose charity",
+   "trusted charity",
+   "which charity zakat",
+   "best charity",
+   "charity verify",
+   "kis idare ko zakat dein",
+   "mo'tabar idara",
+   "charity trustworthy",
+   "fake charity",
+   "reliable charity",
+   "genuine zakat organization",
+   "genuine charity",
+   "genuine organization",
+   "real charity",
+   "verified charity",
+   "trustworthy organization",
+   "find a genuine organization",
+   "reliable organization"
+  ],
+  "answer": "Check that the organization is registered, publishes audited accounts, clearly separates zakat funds from other funds, and gives receipts. Ask which categories it pays zakat to, and prefer ones endorsed by scholars you trust. Zakhira does not recommend specific organizations.",
+  "answer_ur": "Dekhein ke idara registered ho, audited accounts shaya karta ho, zakat ke funds alag rakhta ho aur rasid deta ho. Zakhira kisi khaas idare ki sifarish nahi karti.",
+  "flag": ""
+ },
+ {
+  "id": "z_direct_org",
+  "category": "Who can receive zakat",
+  "question": "Should I give zakat directly or through an organization?",
+  "keywords": [
+   "direct or organization zakat",
+   "zakat directly",
+   "zakat through charity",
+   "directly give zakat",
+   "khud dun ya idara",
+   "organization or direct"
+  ],
+  "answer": "Both are valid if the recipient is eligible. Giving directly lets you see the need yourself, while organizations can reach more people and verify eligibility. Many people do both.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "z_tax",
+  "category": "Zakat basics",
+  "question": "Is zakat the same as tax?",
+  "keywords": [
+   "zakat vs tax",
+   "zakat and tax",
+   "zakat tax same",
+   "tax aur zakat",
+   "income tax zakat",
+   "tax instead of zakat"
+  ],
+  "answer": "No. Zakat is an act of worship with fixed rules and recipients, while taxes are civil obligations. Paying tax does not replace zakat.",
+  "answer_ur": "Nahi. Zakat ibadat hai jis ke ahkam aur mustahiq muqarrar hain, jabke tax riyasti zimmedari hai. Tax dena zakat ka badal nahi.",
+  "flag": ""
+ },
+ {
+  "id": "z_fitrana_who",
+  "category": "Other obligations",
+  "question": "Who must pay fitrana and when?",
+  "keywords": [
+   "who pays fitrana",
+   "fitrana kis par wajib",
+   "fitrana kab dena hai",
+   "when to pay fitrana",
+   "fitrana before eid",
+   "fitrana time",
+   "sadaqah fitr who",
+   "fitrana wajib"
+  ],
+  "answer": "Fitrana is paid for yourself and those you support, before the Eid ul Fitr prayer, and many pay during Ramadan. In the Hanafi school it is obligatory on someone who owns the nisab beyond basic needs, and other schools differ slightly. Ask your scholar.",
+  "answer_ur": "Fitrana apni aur apne zer-e-kafalat afraad ki taraf se Eid ul Fitr ki namaz se pehle diya jata hai, aksar log Ramadan mein de dete hain. Hanafi mein us par wajib hai jo hajat-e-asliya ke ilawa nisab ka malik ho.",
+  "flag": "scholar",
+  "page": 8
+ },
+ {
+  "id": "z_fitrana_amount",
+  "category": "Other obligations",
+  "question": "How much is fitrana this year?",
+  "keywords": [
+   "fitrana amount",
+   "fitrana kitna",
+   "fitrana rate",
+   "how much fitrana",
+   "fitrana kitne ka",
+   "fitrana kitne rupay",
+   "fitrana this year"
+  ],
+  "answer": "The amount is announced each year by religious authorities in your country, usually based on the price of wheat, barley, dates or raisins. Enter this year's announced rate in Seasonal.",
+  "answer_ur": "Rate har saal aap ke mulk ke ulama elaan karte hain, aam taur par gandum, jau, khajoor ya kishmish ki qeemat par. Seasonal mein is saal ka elaan shuda rate likhein.",
+  "flag": "",
+  "page": 8
+ },
+ {
+  "id": "z_qurbani_who",
+  "category": "Other obligations",
+  "question": "Who must offer Qurbani?",
+  "keywords": [
+   "who must do qurbani",
+   "qurbani kis par wajib",
+   "qurbani wajib",
+   "qurbani obligatory",
+   "qurbani kis par farz",
+   "is qurbani compulsory"
+  ],
+  "answer": "In the Hanafi school Qurbani is obligatory on a resident Muslim who owns the nisab beyond basic needs during the days of Eid ul Adha. Other schools consider it a strongly recommended act. Ask your scholar.",
+  "answer_ur": "Hanafi mein qurbani muqeem Muslim par wajib hai jo Eid ul Adha ke dino mein hajat-e-asliya ke ilawa nisab ka malik ho. Doosre madahib mein sunnat-e-muakkada hai.",
+  "flag": "scholar",
+  "page": 8
+ },
+ {
+  "id": "z_qurbani_animal",
+  "category": "Other obligations",
+  "question": "What animals and ages are valid for Qurbani?",
+  "keywords": [
+   "qurbani animal age",
+   "qurbani age",
+   "goat age qurbani",
+   "cow age qurbani",
+   "qurbani janwar umar",
+   "bakra kitne saal ka",
+   "qurbani conditions",
+   "qurbani animal conditions",
+   "how old",
+   "how old cow",
+   "how old goat",
+   "age of cow",
+   "age of goat",
+   "cow age",
+   "goat age",
+   "camel age",
+   "kitne saal ka",
+   "kitni umar",
+   "how old should"
+  ],
+  "answer": "Commonly: a sheep or goat at least one year old (some allow a six-month sheep that looks a year old), a cow or buffalo at least two years, a camel at least five years, and free of serious defects. A cow or camel can be shared by up to seven people. Ask your scholar.",
+  "answer_ur": "Aam taur par bakri/bheD kam az kam 1 saal, gaye/bhains 2 saal, oont 5 saal ka aur aib se paak ho. Gaye ya oont mein 7 hissedar ho sakte hain.",
+  "flag": "scholar",
+  "page": 8
+ },
+ {
+  "id": "z_fidya_kaffara",
+  "category": "Other obligations",
+  "question": "What are fidya and kaffara?",
+  "keywords": [
+   "what is fidya",
+   "what is kaffara",
+   "fidya kya hai",
+   "kaffara kya hai",
+   "fidya kaffara difference",
+   "roza fidya",
+   "missed fast fidya",
+   "fidya"
+  ],
+  "answer": "Fidya is feeding a poor person for each missed fast when someone cannot fast and cannot make it up, such as with long-term illness or old age. Kaffara is the penalty for deliberately breaking a fast without excuse, such as fasting 60 consecutive days or feeding 60 poor people. Amounts and conditions need a scholar.",
+  "answer_ur": "Fidya wo hai jab koi rozay rakhne ya qaza karne ke qabil na ho to har roze ke badle ek miskeen ko khana dena. Kaffara bila uzr roza todne ki saza hai (60 rozay ya 60 miskeen ko khana). Tafseel scholar se poochein.",
+  "flag": "scholar",
+  "page": 7
+ },
+ {
+  "id": "z_sadaqah_jariyah",
+  "category": "Other obligations",
+  "question": "What is sadaqah jariyah?",
+  "keywords": [
+   "sadaqah jariyah",
+   "sadaqa jariya",
+   "ongoing charity",
+   "jari sadaqa",
+   "sadqa jariya",
+   "continuous charity",
+   "sadaqah jariyah examples"
+  ],
+  "answer": "Sadaqah jariyah is charity whose benefit continues, such as digging a well, building a school, planting trees or sharing beneficial knowledge. Zakat money generally cannot be used to build such projects, so use voluntary sadaqah for them.",
+  "answer_ur": "Sadaqah jariyah wo sadaqah hai jis ka faida jari rahe, jaise kuan khudwana, school banana, darakht lagana ya nafa bakhsh ilm. Aam taur par zakat se aise projects nahi banaye jate, sadaqah istemal karein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "z_khums",
+  "category": "Other obligations",
+  "question": "What is khums?",
+  "keywords": [
+   "khums",
+   "khums kya hai",
+   "khums jafari",
+   "khums shia",
+   "one fifth khums"
+  ],
+  "answer": "In Jafari (Shia) fiqh, khums is a one-fifth payment on yearly surplus income and certain gains, in addition to zakat. Zakhira does not calculate khums yet, so ask your marja or scholar.",
+  "answer_ur": "Jafari fiqh mein khums saalana bachat aur kuch aamdani ka paanchwan hissa hai. Zakhira abhi khums ka hisaab nahi karti, apne marja ya scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "f_riba_types",
+  "category": "Islamic finance",
+  "question": "What are the types of riba?",
+  "keywords": [
+   "types of riba",
+   "riba al fadl",
+   "riba al nasiyah",
+   "riba nasiyah",
+   "riba ki qismein",
+   "riba fadl",
+   "kinds of riba"
+  ],
+  "answer": "Scholars describe two main types: riba al-nasi'ah (an added amount charged for delay, as with interest on loans) and riba al-fadl (unequal exchange of the same kind of goods, such as gold for gold, in different amounts or on credit).",
+  "answer_ur": "Ulama do bunyadi qismein batate hain: riba al-nasia (mohlat ke badle izafa, jaise qarz par sood) aur riba al-fadl (ek hi jins ke maal ka kam zyada ya udhaar tabadla).",
+  "flag": "scholar",
+  "links": [
+   [
+    "Qur'an 2:275",
+    "https://quran.com/2/275"
+   ]
+  ],
+  "page": 11
+ },
+ {
+  "id": "f_bank_interest",
+  "category": "Islamic finance",
+  "question": "Is bank interest haram?",
+  "keywords": [
+   "bank interest haram",
+   "bank interest permissible",
+   "savings interest haram",
+   "bank profit haram",
+   "bank ka sood",
+   "interest halal",
+   "conventional bank interest",
+   "bank sood haram",
+   "riba lena",
+   "riba lena kaisa hai",
+   "taking riba",
+   "is taking interest allowed",
+   "riba lena jaiz",
+   "interest lena kaisa hai"
+  ],
+  "answer": "Most contemporary scholars consider fixed interest from conventional banks to be riba, which the Qur'an prohibits (2:275). Islamic banks offer profit-sharing and trade-based products instead. Please ask your scholar.",
+  "answer_ur": "Aksar maasir ulama conventional bank ke tai-shuda sood ko riba kehte hain jo Quran (2:275) mein haram hai. Islamic banks munafa-shirakat aur tijarat par mabni products dete hain. Scholar se poochein.",
+  "flag": "scholar",
+  "links": [
+   [
+    "Qur'an 2:275",
+    "https://quran.com/2/275"
+   ],
+   [
+    "Qur'an 2:278",
+    "https://quran.com/2/278"
+   ]
+  ],
+  "page": 11
+ },
+ {
+  "id": "f_interest_what",
+  "category": "Islamic finance",
+  "question": "What should I do with interest I already received?",
+  "keywords": [
+   "interest received what to do",
+   "interest money what to do",
+   "sood ka paisa kya karun",
+   "what to do with interest",
+   "bank interest dispose",
+   "interest earned what to do",
+   "riba ka kya karna",
+   "riba ka kya karun",
+   "riba ka paisa",
+   "riba paisa kya karna",
+   "what to do with riba",
+   "riba money"
+  ],
+  "answer": "Many scholars advise not keeping it and giving the same amount to the poor or to public welfare without hoping for reward. It is not counted as your zakat or sadaqah. Ask your scholar.",
+  "answer_ur": "Bohat se ulama kehte hain ke sood ki rakam apne paas na rakhein aur bila sawab ki niyyat ke gharibon ya rifah-e-aam mein de dein. Ye aap ki zakat ya sadaqah shumar nahi hoti. Scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "f_murabaha",
+  "category": "Islamic finance",
+  "question": "What is Murabaha?",
+  "keywords": [
+   "murabaha",
+   "murabahah",
+   "cost plus sale",
+   "murabaha kya hai"
+  ],
+  "answer": "Murabaha is a sale where the seller discloses the cost and adds an agreed profit, and the buyer may pay later or in installments. Islamic banks use it to finance goods such as cars or equipment.",
+  "answer_ur": "Murabaha aisi khareed-o-farokht hai jis mein bechne wala laagat bata kar tai-shuda munafa rakhta hai aur khareedar baad mein ya qiston mein ada karta hai.",
+  "flag": "",
+  "page": 6
+ },
+ {
+  "id": "f_ijarah",
+  "category": "Islamic finance",
+  "question": "What is Ijarah?",
+  "keywords": [
+   "ijarah",
+   "ijara",
+   "islamic leasing",
+   "ijarah kya hai",
+   "islamic lease",
+   "leasing",
+   "what is leasing",
+   "leasing in islamic banking",
+   "islamic banking leasing",
+   "lease"
+  ],
+  "answer": "Ijarah is leasing: the owner lets you use an asset for an agreed rent. In ijarah wa iqtina the lease can end with ownership passing to you.",
+  "answer_ur": "",
+  "flag": "",
+  "page": 6
+ },
+ {
+  "id": "f_musharakah",
+  "category": "Islamic finance",
+  "question": "What is Musharakah?",
+  "keywords": [
+   "musharakah",
+   "musharaka",
+   "partnership finance",
+   "diminishing musharakah",
+   "musharakah kya hai"
+  ],
+  "answer": "Musharakah is a partnership where all partners contribute capital, share profit as agreed and bear loss in proportion to their capital. Diminishing musharakah is often used for home finance.",
+  "answer_ur": "",
+  "flag": "",
+  "page": 6
+ },
+ {
+  "id": "f_mudarabah",
+  "category": "Islamic finance",
+  "question": "What is Mudarabah?",
+  "keywords": [
+   "mudarabah",
+   "mudaraba",
+   "profit sharing",
+   "mudarabah kya hai",
+   "pls account",
+   "profit and loss sharing"
+  ],
+  "answer": "Mudarabah is a partnership where one side provides capital and the other provides work, sharing profit at agreed ratios while the capital owner bears financial loss. Islamic savings accounts are often based on it.",
+  "answer_ur": "",
+  "flag": "",
+  "page": 6
+ },
+ {
+  "id": "f_takaful",
+  "category": "Islamic finance",
+  "question": "What is takaful, and is insurance halal?",
+  "keywords": [
+   "takaful",
+   "is insurance halal",
+   "insurance halal",
+   "insurance haram",
+   "life insurance islam",
+   "takaful kya hai",
+   "bima",
+   "insurance islam"
+  ],
+  "answer": "Takaful is mutual protection based on contributions to a shared fund and is offered as an alternative to conventional insurance. Many scholars consider conventional insurance problematic because of excessive uncertainty and interest. Ask your scholar.",
+  "answer_ur": "Takaful mushtarika fund mein atiyat par mabni baahmi tahaffuz hai jo conventional insurance ka mutabadil hai. Bohat se ulama conventional insurance ko gharar aur sood ki wajah se masla-daar samajhte hain. Scholar se poochein.",
+  "flag": "scholar",
+  "page": 6
+ },
+ {
+  "id": "f_sukuk",
+  "category": "Islamic finance",
+  "question": "What are sukuk?",
+  "keywords": [
+   "sukuk",
+   "islamic bonds",
+   "sukuk kya hai",
+   "sukuk bonds",
+   "sukuk certificates"
+  ],
+  "answer": "Sukuk are Shariah-compliant certificates that represent ownership in an asset or project and pay returns from its income rather than interest.",
+  "answer_ur": "",
+  "flag": "invest",
+  "page": 6
+ },
+ {
+  "id": "f_qard",
+  "category": "Islamic finance",
+  "question": "What is Qard Hasan?",
+  "keywords": [
+   "qard hasan",
+   "qarz e hasna",
+   "interest free loan",
+   "qarz hasana",
+   "benevolent loan",
+   "qard e hasan"
+  ],
+  "answer": "Qard hasan is an interest-free loan where only the amount borrowed is repaid. It is encouraged as an act of kindness, and the lender should be patient with a struggling borrower.",
+  "answer_ur": "Qarz-e-hasna bila sood qarz hai jis mein sirf asal rakam wapas hoti hai. Ye neki ka kaam hai aur tangdast qarzdar ko mohlat dena pasandeeda hai.",
+  "flag": "",
+  "links": [
+   [
+    "Qur'an 2:280",
+    "https://quran.com/2/280"
+   ]
+  ],
+  "page": 5
+ },
+ {
+  "id": "f_halal_invest",
+  "category": "Islamic finance",
+  "question": "What makes an investment halal?",
+  "keywords": [
+   "halal investment",
+   "what is halal investing",
+   "halal investing criteria",
+   "shariah compliant investment",
+   "halal invest",
+   "how to invest halal",
+   "halal stock criteria",
+   "halal kaise",
+   "invest halal",
+   "invest without riba",
+   "riba free investment",
+   "invest riba free",
+   "interest free investment",
+   "invest without interest",
+   "riba free invest"
+  ],
+  "answer": "Common conditions: the business is lawful (no alcohol, interest-based finance, gambling and similar), debt and interest income stay within limits, the contract is clear and free of excessive uncertainty, and there is real ownership and risk-sharing. Check with a Shariah board or scholar.",
+  "answer_ur": "Aam shara'it: karobar jaiz ho (sharab, sood par mabni maali khidmat, jua wagera nahi), qarz aur haram aamdani hadd ke andar ho, muaheda saaf ho aur asal malkiyat aur khatre mein shirakat ho. Shariah board ya scholar se tasdeeq karein.",
+  "flag": "invest",
+  "page": 6
+ },
+ {
+  "id": "f_kmi",
+  "category": "Islamic finance",
+  "question": "What is the KMI-30 index?",
+  "keywords": [
+   "kmi30",
+   "kmi 30",
+   "kmi-30",
+   "meezan index",
+   "karachi meezan index",
+   "shariah index pakistan",
+   "kmi index"
+  ],
+  "answer": "KMI-30 is the Karachi Meezan Index, an index of 30 Shariah-compliant companies on the Pakistan Stock Exchange, screened with the help of a Shariah advisor. Being in the index is a starting point, not a guarantee, so check the current list.",
+  "answer_ur": "KMI-30 Pakistan Stock Exchange ki 30 Shariah-compliant companies ka index hai. Index mein hona sirf ibtidai rehnumai hai, current list zaroor dekhein.",
+  "flag": "invest",
+  "links": [
+   [
+    "Pakistan Stock Exchange",
+    "https://www.psx.com.pk"
+   ]
+  ],
+  "page": 6
+ },
+ {
+  "id": "f_funds",
+  "category": "Islamic finance",
+  "question": "Are Islamic mutual funds safe and halal?",
+  "keywords": [
+   "islamic mutual fund",
+   "halal mutual fund",
+   "shariah compliant fund",
+   "islamic fund pakistan",
+   "meezan fund",
+   "islamic fund safe",
+   "islamic funds"
+  ],
+  "answer": "Islamic funds invest only in Shariah-compliant assets under a Shariah advisor and are regulated by the SECP in Pakistan, but returns are not guaranteed and values can fall. Read the fund's offering document and check its Shariah board.",
+  "answer_ur": "Islamic funds sirf Shariah-compliant assets mein Shariah advisor ki nigrani mein invest karte hain aur Pakistan mein SECP ke zer-e-nigrani hain, lekin munafa guaranteed nahi hota. Offering document aur Shariah board dekhein.",
+  "flag": "invest",
+  "links": [
+   [
+    "SECP",
+    "https://www.secp.gov.pk"
+   ]
+  ],
+  "page": 6
+ },
+ {
+  "id": "f_gold_invest",
+  "category": "Islamic finance",
+  "question": "Is investing in gold halal?",
+  "keywords": [
+   "gold investment halal",
+   "buying gold halal",
+   "gold halal",
+   "digital gold halal",
+   "gold etf halal",
+   "sone mein investment",
+   "gold invest",
+   "gold futures halal",
+   "gold on installments",
+   "buy gold installments",
+   "gold ki qist",
+   "gold on credit",
+   "gold on installment"
+  ],
+  "answer": "Buying physical gold with immediate payment and possession is generally accepted. Scholars discuss digital gold, gold futures and installment purchases of gold, so check the details with your scholar before investing.",
+  "answer_ur": "",
+  "flag": "invest",
+  "page": 6
+ },
+ {
+  "id": "f_shares",
+  "category": "Islamic finance",
+  "question": "Is buying and selling shares halal?",
+  "keywords": [
+   "share trading halal",
+   "stock market halal",
+   "stocks halal",
+   "psx halal",
+   "trading halal",
+   "day trading halal",
+   "share market jaiz",
+   "stock exchange halal",
+   "share halal"
+  ],
+  "answer": "Owning shares in Shariah-compliant companies is permitted by many scholars. Practices such as interest-based margin, short selling and pure speculation are widely discouraged or prohibited. Ask your scholar.",
+  "answer_ur": "Shariah-compliant companies ke shares rakhna bohat se ulama ke nazdeek jaiz hai. Sood par margin, short selling aur mehaz saTTa aam taur par mana ya na-pasandeeda hain. Scholar se poochein.",
+  "flag": "invest",
+  "page": 6
+ },
+ {
+  "id": "f_home",
+  "category": "Islamic finance",
+  "question": "How can I buy a house without interest?",
+  "keywords": [
+   "home finance islamic",
+   "islamic mortgage",
+   "house loan without interest",
+   "ghar kharidna bina sood",
+   "halal home loan",
+   "interest free house",
+   "diminishing musharakah home",
+   "islamic home loan"
+  ],
+  "answer": "Islamic banks offer home finance such as diminishing musharakah or ijarah, where the bank co-owns or owns the house and you pay rent and buy its share over time. Compare the costs and check the bank's Shariah board approval.",
+  "answer_ur": "Islamic banks diminishing musharakah ya ijarah par ghar ki financing dete hain. Akhrajaat ka muazna karein aur bank ke Shariah board ki manzoori dekhein.",
+  "flag": "invest",
+  "page": 6
+ },
+ {
+  "id": "f_creditcard",
+  "category": "Islamic finance",
+  "question": "Is a credit card allowed in Islam?",
+  "keywords": [
+   "credit card halal",
+   "credit card haram",
+   "credit card islam",
+   "credit card jaiz",
+   "islamic credit card"
+  ],
+  "answer": "Scholars generally warn against credit cards that charge interest or late fees. If you use one, pay the full balance on time. Some banks offer Shariah-approved cards. Ask your scholar.",
+  "answer_ur": "Ulama aam taur par sood ya late fee wale credit card se mana karte hain. Istemal karein to poora balance waqt par ada karein. Scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "f_scam",
+  "category": "Islamic finance",
+  "question": "How do I avoid investment scams?",
+  "keywords": [
+   "investment scam",
+   "avoid scam",
+   "fraud investment",
+   "ponzi",
+   "pyramid scheme",
+   "guaranteed returns",
+   "double your money",
+   "fake investment",
+   "check secp registration",
+   "scam shield",
+   "scam",
+   "fraud",
+   "scheme",
+   "signs of fraud",
+   "fraud signs",
+   "spot a scam",
+   "how to spot a scam",
+   "scam signs",
+   "fraud scheme",
+   "dhoka"
+  ],
+  "answer": "Red flags: guaranteed or very high returns, pressure to decide fast, rewards for recruiting others, no written contract and unregistered companies. Verify registration with the SECP or the State Bank, never share passwords or OTP codes, and consult a scholar and a professional.",
+  "answer_ur": "Khatre ki nishaniyan: guaranteed ya bohat zyada munafa, jaldi faisle ka dabao, doosron ko shamil karne par inaam, likhit muaheda na hona aur ghair-registered company. SECP ya State Bank se registration check karein aur password ya OTP kisi ko na dein.",
+  "flag": "invest",
+  "links": [
+   [
+    "SECP (Securities and Exchange Commission of Pakistan)",
+    "https://www.secp.gov.pk"
+   ],
+   [
+    "State Bank of Pakistan",
+    "https://www.sbp.org.pk"
+   ]
+  ],
+  "page": 6
+ },
+ {
+  "id": "f_savings",
+  "category": "Money management",
+  "question": "How can I save money halal?",
+  "keywords": [
+   "halal savings",
+   "islamic savings account",
+   "save halal",
+   "where to save money",
+   "halal bachat",
+   "islamic bank account",
+   "halal saving options"
+  ],
+  "answer": "Options include Islamic savings accounts (profit-sharing, with rates that vary), physical gold and Shariah-compliant funds, depending on your goals and risk. Keep an emergency fund somewhere easy to access.",
+  "answer_ur": "Islamic savings account (munafa-shirakat, rate badalte rehte hain), asli sona aur Shariah-compliant funds aap ke maqsad aur khatre ke mutabiq options hain. Emergency fund aisi jagah rakhein jahan se asaani se mil sake.",
+  "flag": "invest",
+  "page": 4
+ },
+ {
+  "id": "f_emergency",
+  "category": "Money management",
+  "question": "How big should my emergency fund be?",
+  "keywords": [
+   "emergency fund",
+   "emergency savings",
+   "rainy day fund",
+   "how much to save emergency",
+   "emergency fund kitna",
+   "emergency fund kitni"
+  ],
+  "answer": "A common guideline is three to six months of essential expenses, kept somewhere easy to access. Use the Goals page to track it.",
+  "answer_ur": "Aam rehnumai teen se chhe mahine ke zaroori akhrajaat hai, jo asaani se miley. Goals page par track karein.",
+  "flag": "invest",
+  "page": 4
+ },
+ {
+  "id": "f_debtfirst",
+  "category": "Money management",
+  "question": "Should I pay debts before saving or investing?",
+  "keywords": [
+   "pay debt first",
+   "debt before investing",
+   "repay loan first",
+   "qarz pehle utaron",
+   "debt payoff",
+   "clear debts",
+   "debt or savings first"
+  ],
+  "answer": "Islam stresses repaying debts promptly, and high-cost debt usually deserves priority. A common order is: keep a small emergency fund, clear debts, then save and invest. Use the Qarz page to track due dates.",
+  "answer_ur": "Islam qarz jald ada karne par zor deta hai. Aam tarteeb: chhota emergency fund, phir qarz ada karna, phir bachat aur investment. Qarz page par due dates track karein.",
+  "flag": "",
+  "page": 5
+ },
+ {
+  "id": "f_debtislam",
+  "category": "Money management",
+  "question": "What does Islam say about debt?",
+  "keywords": [
+   "islam on debt",
+   "debt in islam",
+   "qarz islam",
+   "borrowing in islam",
+   "qarz lena",
+   "debt islam"
+  ],
+  "answer": "Islam permits borrowing for genuine need but discourages unnecessary debt, urges repaying on time and advises writing the debt down (2:282). Giving time to, or forgiving, a struggling debtor is encouraged (2:280).",
+  "answer_ur": "Islam asli zaroorat par qarz lene ki ijazat deta hai lekin be-wajah qarz se mana karta hai, waqt par ada karne aur qarz likh lene ka hukm deta hai (2:282). Tangdast ko mohlat dena ya maaf karna pasandeeda hai (2:280).",
+  "flag": "",
+  "links": [
+   [
+    "Qur'an 2:282",
+    "https://quran.com/2/282"
+   ],
+   [
+    "Qur'an 2:280",
+    "https://quran.com/2/280"
+   ]
+  ],
+  "page": 5
+ },
+ {
+  "id": "f_save_ok",
+  "category": "Money management",
+  "question": "Is saving money allowed in Islam?",
+  "keywords": [
+   "is saving allowed",
+   "saving in islam",
+   "hoarding",
+   "kanz",
+   "jama karna",
+   "paisa jama karna jaiz",
+   "saving money islam"
+  ],
+  "answer": "Saving is permitted and sensible. What the Qur'an criticizes is hoarding wealth while withholding the rights due on it, such as zakat (9:34-35). Pay zakat, support your dependents, and saving is fine.",
+  "answer_ur": "Bachat jaiz aur samajhdari hai. Quran us jama-andozi ki mazammat karta hai jis mein maal ke haqooq jaise zakat roke jayen (9:34-35).",
+  "flag": "",
+  "links": [
+   [
+    "Qur'an 9:34",
+    "https://quran.com/9/34"
+   ]
+  ]
+ },
+ {
+  "id": "f_waste",
+  "category": "Money management",
+  "question": "Does Islam discourage wasting money?",
+  "keywords": [
+   "waste money islam",
+   "israf",
+   "extravagance",
+   "fazool kharchi",
+   "spending wisely",
+   "squander",
+   "tabdhir",
+   "wasteful spending",
+   "spend too much",
+   "wedding expenses",
+   "weddings spending",
+   "shaadi kharch",
+   "extravagant wedding",
+   "simple wedding",
+   "spending on weddings",
+   "wedding spending"
+  ],
+  "answer": "Yes. The Qur'an says not to squander wealth wastefully (17:26-27) and praises moderation in spending. A budget helps you spend on needs, keep savings and still give.",
+  "answer_ur": "Haan. Quran fuzool kharchi se mana karta hai (17:26-27) aur etidal ki tareef karta hai. Budget se zaruriyat, bachat aur sadaqah teeno sambhalna asaan hota hai.",
+  "flag": "",
+  "links": [
+   [
+    "Qur'an 17:26",
+    "https://quran.com/17/26"
+   ]
+  ],
+  "page": 3
+ },
+ {
+  "id": "f_halal_income",
+  "category": "Money management",
+  "question": "What counts as halal income?",
+  "keywords": [
+   "halal income",
+   "halal kamai",
+   "halal earning",
+   "haram income",
+   "haram job",
+   "halal job",
+   "income halal haram",
+   "haram kamai"
+  ],
+  "answer": "Income from lawful work and trade is halal. Income from interest, gambling, theft, fraud, bribes or selling forbidden goods is not. If your job involves doubtful elements, ask a scholar.",
+  "answer_ur": "Jaiz kaam aur tijarat ki kamai halal hai. Sood, jua, chori, dhoka, rishwat ya haram cheezon ki farokht ki kamai halal nahi. Shak ho to scholar se poochein.",
+  "flag": "scholar"
+ },
+ {
+  "id": "f_will",
+  "category": "Inheritance and wills",
+  "question": "How much can I leave in a will?",
+  "keywords": [
+   "islamic will",
+   "wasiyyah",
+   "wasiyat",
+   "will islam",
+   "will kitna",
+   "wasiyat kitni",
+   "bequest",
+   "one third",
+   "wasiyat kaise",
+   "will for my friend",
+   "will for someone",
+   "write a will for friend",
+   "leave in will to friend",
+   "will to non heir"
+  ],
+  "answer": "In general a will can cover up to one third of your estate and is meant for people who are not already heirs, because heirs receive fixed shares as inheritance. Funeral costs and debts come first. Ask a scholar to help you write it.",
+  "answer_ur": "Aam taur par wasiyat tehai (1/3) maal tak aur un logon ke liye hoti hai jo pehle se waris nahi, kyunke waris muqarrar hissa pate hain. Pehle kafan dafan aur qarz. Scholar se likhwane mein madad lein.",
+  "flag": "scholar",
+  "links": [
+   [
+    "Qur'an 4:11",
+    "https://quran.com/4/11"
+   ]
+  ],
+  "page": 9
+ },
+ {
+  "id": "f_inherit_quran",
+  "category": "Inheritance and wills",
+  "question": "What does the Qur'an say about inheritance?",
+  "keywords": [
+   "inheritance quran",
+   "quran inheritance",
+   "wirasat quran",
+   "ayat wirasat",
+   "faraid quran",
+   "quranic inheritance shares",
+   "miras quran",
+   "inheritance ayat",
+   "who inherits",
+   "who gets inheritance",
+   "who are the heirs",
+   "heirs",
+   "waris kaun",
+   "who gets property after death",
+   "who inherits from a person"
+  ],
+  "answer": "Surah An-Nisa gives the fixed shares: verses 4:11-12 cover children, parents and spouses, and 4:176 covers relatives such as siblings when there are no children or parents. Shares are paid after debts and any valid will.",
+  "answer_ur": "Surah An-Nisa mein muqarrar hisse hain: 4:11-12 mein aulad, walidain aur miyan biwi, aur 4:176 mein bhai behan jaise rishtedar. Hisse qarz aur jaiz wasiyat ke baad ada hote hain.",
+  "flag": "scholar",
+  "links": [
+   [
+    "Qur'an 4:11",
+    "https://quran.com/4/11"
+   ],
+   [
+    "Qur'an 4:12",
+    "https://quran.com/4/12"
+   ],
+   [
+    "Qur'an 4:176",
+    "https://quran.com/4/176"
+   ]
+  ],
+  "page": 9
+ },
+ {
+  "id": "f_women_share",
+  "category": "Inheritance and wills",
+  "question": "Do daughters and women get a smaller share?",
+  "keywords": [
+   "daughter share",
+   "women inheritance",
+   "beti ka hissa",
+   "women share inheritance",
+   "why daughter half",
+   "son daughter share",
+   "aurat ka hissa",
+   "daughter inheritance"
+  ],
+  "answer": "In many cases a daughter's share is half of a son's, because Islamic law places the duty of financial support on men, while a woman's share is hers without such obligations. In other cases, such as some mothers and siblings, women's shares can equal or exceed men's. A scholar can apply the rules to your family.",
+  "answer_ur": "Kai surtaon mein beti ka hissa bete se aadha hota hai kyunke kafalat ki zimmedari mard par hai, jabke aurat ka hissa us ki apni milkiyat hai. Doosri surtaon mein aurat ka hissa barabar ya zyada bhi hota hai. Apne khandan ke liye scholar se poochein.",
+  "flag": "scholar",
+  "links": [
+   [
+    "Qur'an 4:11",
+    "https://quran.com/4/11"
+   ]
+  ],
+  "page": 9
+ },
+ {
+  "id": "f_inherit_order",
+  "category": "Inheritance and wills",
+  "question": "What is paid first from an estate?",
+  "keywords": [
+   "estate order",
+   "what first from estate",
+   "funeral costs debts",
+   "inheritance order",
+   "pehle kya ada hota hai",
+   "kafan dafan qarz",
+   "order of inheritance payments",
+   "debts paid before inheritance",
+   "debts before inheritance",
+   "qarz before wirasat",
+   "how are debts paid",
+   "debts and inheritance"
+  ],
+  "answer": "Usually: funeral and burial costs, then debts, then a valid will (up to one third), and the remainder is divided among the heirs by their shares.",
+  "answer_ur": "Aam tarteeb: kafan dafan ke akhrajaat, phir qarz, phir jaiz wasiyat (tehai tak), aur baqi maal warasa mein hisson ke mutabiq taqseem hota hai.",
+  "flag": "scholar",
+  "page": 9
+ },
+ {
+  "id": "u_accuracy",
+  "category": "Using the app",
+  "question": "How accurate is the zakat calculator?",
+  "keywords": [
+   "accurate calculator",
+   "calculator accuracy",
+   "how accurate",
+   "sahi hai calculator",
+   "calculator trust",
+   "reliable calculator",
+   "is calculator correct",
+   "accuracy",
+   "calculate accuracy",
+   "is calculation correct",
+   "calculation accurate",
+   "calculater accuracy"
+  ],
+  "answer": "It follows a clear standard method (silver nisab, 2.5%, assets plus loans owed minus debts) and is only as accurate as the data and rates you enter. Differences between schools and special cases such as jewelry or loans need a scholar.",
+  "answer_ur": "Ye ek saaf standard tareeqa istemal karti hai (chandi ka nisab, 2.5%, assets + lena - dena) aur utni hi durust hai jitna aap ka diya hua data aur rate. Madahib ke farq aur khaas surtein scholar se poochein.",
+  "flag": "scholar",
+  "page": 2
+ },
+ {
+  "id": "u_method",
+  "category": "Using the app",
+  "question": "Which method does the calculator follow?",
+  "keywords": [
+   "which method",
+   "which fiqh calculator",
+   "hanafi calculator",
+   "calculator method",
+   "kaun sa fiqh",
+   "nisab method",
+   "calculator fiqh"
+  ],
+  "answer": "One standard method often followed in Hanafi practice: silver nisab, combined wealth, and 2.5% of net wealth held for a lunar year. The fiqh you choose at sign-up is stored but does not change the calculation yet.",
+  "answer_ur": "Ek standard tareeqa jo Hanafi amal mein aam hai: chandi ka nisab, mili-juli wealth aur ek Hijri saal ke baad net wealth ka 2.5%. Sign-up par chuna hua fiqh save hota hai lekin abhi hisaab nahi badalta.",
+  "flag": "scholar",
+  "page": 2
+ },
+ {
+  "id": "u_family",
+  "category": "Using the app",
+  "question": "Can I manage my family's zakat in one account?",
+  "keywords": [
+   "family zakat",
+   "family account",
+   "multiple people",
+   "wife zakat account",
+   "joint family",
+   "family members add",
+   "ghar walon ki zakat"
+  ],
+  "answer": "A family mode is planned. For now, create one account per person, or add combined wealth in one account if your scholar says one person pays for the household. Each person generally pays on their own wealth.",
+  "answer_ur": "Family mode aage aayega. Filhal har shakhs ka alag account banayein. Har shakhs aam taur par apni wealth par zakat deta hai.",
+  "flag": "scholar"
+ },
+ {
+  "id": "u_currency",
+  "category": "Using the app",
+  "question": "Does the app support other currencies?",
+  "keywords": [
+   "other currency app",
+   "usd app",
+   "dollars in app",
+   "multi currency",
+   "currency change",
+   "dirham in app",
+   "currency support",
+   "enter foreign money",
+   "foreign money in app",
+   "enter dollars in app",
+   "dollar in app",
+   "foreign money app"
+  ],
+  "answer": "Not yet. The app uses Pakistani rupees. Convert foreign amounts to rupees at today's rate and add them.",
+  "answer_ur": "Abhi nahi. App Pakistani rupay istemal karti hai. Bahar ki raqam aaj ke rate se rupay mein badal kar likhein.",
+  "flag": ""
+ },
+ {
+  "id": "u_laptop",
+  "category": "Using the app",
+  "question": "Can I use Zakhira on a computer?",
+  "keywords": [
+   "laptop",
+   "computer",
+   "pc",
+   "website",
+   "desktop",
+   "browser",
+   "laptop par chal sakti",
+   "use on computer"
+  ],
+  "answer": "Yes. Zakhira is a website, so it works in any modern browser on a computer, tablet or phone, with the same account.",
+  "answer_ur": "Haan. Zakhira website hai, is liye computer, tablet ya phone ke kisi bhi browser mein usi account se chalti hai.",
+  "flag": ""
+ },
+ {
+  "id": "u_update",
+  "category": "Using the app",
+  "question": "How do I update the app?",
+  "keywords": [
+   "update app",
+   "new version",
+   "app update",
+   "update kaise",
+   "latest version",
+   "app purani"
+  ],
+  "answer": "Zakhira is a website, so updates appear automatically when you open it. The Android app simply opens the website. Refresh the page if you do not see a recent change.",
+  "answer_ur": "Zakhira website hai, is liye update khud nazar aati hai. Android app website hi kholti hai. Naya change na dikhe to page refresh karein.",
+  "flag": ""
+ },
+ {
+  "id": "u_sidebar",
+  "category": "Using the app",
+  "question": "I cannot see the menu on my phone.",
+  "keywords": [
+   "menu not showing",
+   "sidebar not showing",
+   "menu nahi dikh raha",
+   "sidebar missing",
+   "where is menu phone",
+   "hamburger",
+   "menu gayab"
+  ],
+  "answer": "On a narrow screen the sidebar is hidden. Tap the small arrow at the top left to open it, and tap again to close it.",
+  "answer_ur": "Chhoti screen par sidebar chhupa hota hai. Upar left ka chhota arrow dabayein to menu khul jata hai.",
+  "flag": ""
+ },
+ {
+  "id": "u_wrong",
+  "category": "Using the app",
+  "question": "How do I report a wrong answer from this assistant?",
+  "keywords": [
+   "wrong answer chatbot",
+   "report wrong answer",
+   "chatbot galat",
+   "assistant wrong",
+   "feedback chatbot",
+   "jawab galat",
+   "incorrect answer"
+  ],
+  "answer": "Press the thumbs-down button under the answer. Your vote is saved so the answer can be reviewed. For religious questions always check with a scholar.",
+  "answer_ur": "Jawab ke neeche thumbs-down dabayein. Aap ka vote save hota hai taake jawab dekha ja sake. Dini masail mein hamesha scholar se poochein.",
+  "flag": ""
+ },
+ {
+  "id": "u_pdf",
+  "category": "Using the app",
+  "question": "Can I print or save my report as PDF?",
+  "keywords": [
+   "print report",
+   "save pdf",
+   "report pdf",
+   "pdf download",
+   "print karna",
+   "report print",
+   "pdf of my zakat calculation",
+   "zakat calculation pdf",
+   "zakat pdf",
+   "download calculation",
+   "pdf of zakat"
+  ],
+  "answer": "The Reports page downloads a Markdown file and CSV files. For a PDF, open the page in your browser and use Print, then Save as PDF. A built-in PDF report is planned.",
+  "answer_ur": "Reports page Markdown aur CSV download karta hai. PDF ke liye browser mein Print kar ke Save as PDF chunein. Built-in PDF report aage aayegi.",
+  "flag": "",
+  "page": 12
+ },
+ {
+  "id": "u_hijri",
+  "category": "Using the app",
+  "question": "Where can I see the Hijri date?",
+  "keywords": [
+   "hijri date",
+   "islamic date",
+   "hijri calendar",
+   "hijri tareekh",
+   "islami tareekh",
+   "today hijri date"
+  ],
+  "answer": "The Dashboard banner shows your next zakat date together with its Hijri date.",
+  "answer_ur": "Dashboard ke banner mein aap ki agli zakat ki tareekh Hijri date ke saath nazar aati hai.",
+  "flag": "",
+  "page": 0
+ },
+ {
+  "id": "u_networth",
+  "category": "Using the app",
+  "question": "How is net worth calculated?",
+  "keywords": [
+   "net worth calculated",
+   "net worth formula",
+   "how net worth",
+   "net worth kaise"
+  ],
+  "answer": "Net worth = assets (including gold and silver at your rates) + open loans owed to you - open debts you owe.",
+  "answer_ur": "",
+  "flag": "",
+  "page": 0
+ },
+ {
+  "id": "u_charts_empty",
+  "category": "Using the app",
+  "question": "Why are my charts empty?",
+  "keywords": [
+   "charts empty",
+   "charts not showing",
+   "dashboard empty",
+   "no chart",
+   "charts nahi aa rahe",
+   "graph nahi",
+   "empty dashboard"
+  ],
+  "answer": "Charts need data. Add assets, income and expenses, goals or giving records, or press Load sample data on the Dashboard to see examples.",
+  "answer_ur": "Charts ko data chahiye. Assets, income aur kharch, goals ya giving likhein, ya Dashboard par Load sample data dabayein.",
+  "flag": "",
+  "page": 0
+ },
+ {
+  "id": "u_zero",
+  "category": "Using the app",
+  "question": "Why is my net worth zero?",
+  "keywords": [
+   "net worth zero",
+   "rs 0",
+   "zero net worth",
+   "net worth 0",
+   "sab zero",
+   "everything zero"
+  ],
+  "answer": "No assets have been added yet, or your debts equal your assets. Add your assets in Assets and your loans in Qarz.",
+  "answer_ur": "Abhi assets nahi likhe, ya qarz assets ke barabar hain. Assets aur Qarz mein likhein.",
+  "flag": "",
+  "page": 1
+ },
+ {
+  "id": "u_backup",
+  "category": "Using the app",
+  "question": "How do I back up my data?",
+  "keywords": [
+   "backup data",
+   "export data",
+   "save my data",
+   "data backup",
+   "data save kaise",
+   "download data"
+  ],
+  "answer": "Download your report and the CSV files from Reports and Giving regularly. A full data export and a secure database are planned.",
+  "answer_ur": "Reports aur Giving se report aur CSV files waqtan fawaqtan download karte rahein. Mukammal export aur secure database aage aayega.",
+  "flag": "",
+  "page": 12
+ },
+ {
+  "id": "u_feature",
+  "category": "Using the app",
+  "question": "How do I suggest a new feature?",
+  "keywords": [
+   "suggest feature",
+   "new feature request",
+   "feature request",
+   "suggestion",
+   "idea for app",
+   "naya feature",
+   "suggest an idea"
+  ],
+  "answer": "{support} Please describe the feature and how you would use it.",
+  "answer_ur": "",
+  "flag": ""
+ },
+ {
+  "id": "z_fitrana_why",
+  "category": "Other obligations",
+  "question": "Why do we pay fitrana?",
+  "keywords": [
+   "why fitrana",
+   "why pay fitrana",
+   "fitrana importance",
+   "purpose of fitrana",
+   "fitrana kyun",
+   "fitrana ki hikmat",
+   "fitrana kyun dete hain"
+  ],
+  "answer": "Scholars explain that fitrana purifies the fast from small shortcomings and helps poor people celebrate Eid, so it is paid before the Eid prayer.",
+  "answer_ur": "Ulama kehte hain ke fitrana rozon ki kotahiyon ka kaffara banta hai aur gareebon ko Eid manane mein madad deta hai, is liye Eid ki namaz se pehle diya jata hai.",
+  "flag": "scholar",
+  "page": 8
+ },
+ {
+  "id": "z_inherited_gift",
+  "category": "Zakat basics",
+  "question": "Is zakat due on wealth I inherited or received as a gift?",
+  "keywords": [
+   "inherited gold",
+   "zakat on inheritance",
+   "zakat on gift",
+   "received gift zakat",
+   "tohfa zakat",
+   "wirasat mein mila",
+   "inherited money zakat",
+   "zakat on inherited",
+   "gift money zakat",
+   "zakat on gold i inherited"
+  ],
+  "answer": "Inherited or gifted wealth becomes yours when you receive it. Add it to your Assets, and if your total wealth reaches the nisab and a lunar year passes on it, zakat applies. Scholars differ on timing details, so ask yours.",
+  "answer_ur": "Wirasat ya tohfe mein mila maal wasooli ke baad aap ka ho jata hai. Assets mein shamil karein; agar total nisab tak pahunche aur us par Hijri saal guzre to zakat lagti hai.",
+  "flag": "scholar",
+  "page": 1
+ },
+ {
+  "id": "f_hajj_loan",
+  "category": "Islamic finance",
+  "question": "Can I take a loan to perform Hajj?",
+  "keywords": [
+   "hajj loan",
+   "loan for hajj",
+   "borrow for hajj",
+   "qarz le kar hajj",
+   "umrah loan",
+   "loan for umrah",
+   "hajj on loan"
+  ],
+  "answer": "Hajj is obligatory only for those who have the means. Many scholars say a person need not borrow to perform it, and interest-based loans are not allowed. Save through the Goals page instead and ask your scholar about your case.",
+  "answer_ur": "Hajj sirf us par farz hai jis ke paas istita'at ho. Bohat se ulama kehte hain ke hajj ke liye qarz lena zaroori nahi aur sood wala qarz jaiz nahi. Goals mein bachat karein aur scholar se poochein.",
+  "flag": "scholar",
+  "page": 4
+ },
+ {
+  "id": "f_bank_profit",
+  "category": "Islamic finance",
+  "question": "How do Islamic banks make profit?",
+  "keywords": [
+   "how do islamic banks make profit",
+   "islamic bank profit",
+   "islamic bank earn",
+   "how islamic banks work",
+   "islamic banking",
+   "islamic bank kaise kaam karta",
+   "how does islamic banking work"
+  ],
+  "answer": "Islamic banks earn through trade-based sales (murabaha), leasing (ijarah), partnerships and profit sharing (musharakah, mudarabah) instead of charging interest on loans. A Shariah board supervises their products.",
+  "answer_ur": "Islamic banks sood ke bajaye tijarat (murabaha), ijara aur sharakat/mudarabah se kamate hain. Un ke products Shariah board ki nigrani mein hote hain.",
+  "flag": "scholar",
+  "page": 6
  }
 ]

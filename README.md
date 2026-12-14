@@ -24,11 +24,13 @@ Put these image files next to `app.py` (or in an `assets` folder). PNG, JPG or W
 - `tile_e` (net worth), `tile_g` (zakat due), `tile_s` (gold + silver), `tile_b` (saved), `tile_r` (given): small transparent PNG icons
 
 ## Ask Zakhira chatbot
-The sidebar page "Ask Zakhira" answers common questions and explains every module. It needs no paid service and runs fully inside the app.
-- `faq.json` holds all questions and answers (73 entries). Each entry has an id, category, question, keywords (English and Roman Urdu), answer, optional `answer_ur`, and an optional flag (`scholar` or `invest`) that adds a disclaimer.
-- To add or fix an answer, edit `faq.json` on GitHub and commit. The app redeploys automatically.
-- Questions the bot could not answer are saved (without numbers or emails) in `unanswered.json`, and thumbs up/down votes in `feedback.json`. To read them, add `ADMIN_EMAIL = "your@email.com"` in the app's Secrets (Streamlit Cloud > Manage app > Settings > Secrets), log in with that email and open the Admin box at the bottom of the chat page. Optional: `SUPPORT_EMAIL` shows a contact address in the support answer.
-- On Streamlit Cloud these two log files can reset when the app restarts, so copy the list from time to time.
+The sidebar page "Ask Zakhira" answers questions about zakat, Islamic finance, inheritance and every page of the app. It runs inside the app and needs no paid service.
+- `faq.json` holds all questions and answers (187 entries). Each entry has an id, category, question, keywords (English and Roman Urdu), answer, optional `answer_ur` (Roman Urdu answer), an optional `flag` (`scholar` or `invest` adds a disclaimer), optional `links` (list of `["label", "url"]`) and an optional `page` (number of the page to open: 0 Dashboard, 1 Assets, 2 Zakat and so on).
+- The search understands spelling mistakes, plural forms, common Roman Urdu words and word order, and ignores off-topic questions. The "Browse and search all questions" box on the page lets users read or search every answer by category.
+- To add or fix an answer, edit `faq.json` on GitHub and commit. The app redeploys automatically. When you add an entry, include several different ways people might ask it in `keywords`.
+- Questions the bot could not answer are saved (without numbers or emails) in `unanswered.json`, and thumbs up/down votes in `feedback.json`. To read them, add `ADMIN_EMAIL = "your@email.com"` in the app's Secrets (Streamlit Cloud > Manage app > Settings > Secrets), log in with that email and open the Admin box at the bottom of the chat page. Optional: `SUPPORT_EMAIL` shows a contact address in the support answer. On Streamlit Cloud these log files can reset when the app restarts, so copy the list from time to time.
+- Optional AI fallback (off by default): add `ANTHROPIC_API_KEY = "..."` in Secrets. When no verified answer matches, the app then asks Claude, giving it only the question and the closest FAQ entries (never your data), and labels the reply as AI-generated. It is limited to 15 AI answers per visit and costs a small amount per answer. This path has not been tested with a real key, so try it yourself before sharing the app. Never put the key in GitHub.
+- All answers are general information. Please have a qualified scholar review `faq.json` before launch.
 
 ## Flutter app
 ```

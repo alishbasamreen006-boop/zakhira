@@ -1,5 +1,5 @@
 import streamlit as st, json, os, hashlib, base64, datetime as dt, random
-import functools, mimetypes, re, difflib
+import functools, mimetypes, re, difflib, math, urllib.request
 import pandas as pd, plotly.express as px, plotly.graph_objects as go
 try:
     from hijridate import Gregorian
@@ -391,38 +391,101 @@ def _jsave(p, d):
 @st.cache_data
 def load_faq(): return _jload(os.path.join(BASE, "faq.json"), [])
 STOP = set("a an the is are am to of in on for and or do does did i my me you your it this that how what why can with at be by from as please".split())
+GENERIC = {"zakat", "zakhira", "app", "islam", "islamic", "page", "tell", "explain", "about", "know", "give", "want"}
 RU = set("kaise kya kitni kitna hai hain mein mai ka ki ke karun karon nahi nahin mujhe meri mera mere kab kyun kyu bhool hoga hota karna banti kahan kidhar aur se ko ho hoti daalun likhun dikhta".split())
 RU_STRONG = {"kaise", "kitni", "kitna", "karun", "karon", "nahi", "meri", "mera", "bhool", "kya", "kyun", "banti", "daalun"}
+# spelling variants and Roman Urdu words are mapped to one canonical word, for the question and for the FAQ keywords alike
+VARIANTS = {"zakaat": "zakat", "zakah": "zakat", "zakaah": "zakat", "nisaab": "nisab", "nisaaab": "nisab", "sadaqa": "sadaqah", "sadqa": "sadaqah", "sadqah": "sadaqah", "sadaqat": "sadaqah",
+            "fitra": "fitrana", "fitrah": "fitrana", "virasat": "wirasat", "miras": "wirasat", "meeras": "wirasat", "jewellery": "jewelry", "jewelery": "jewelry", "zewar": "jewelry", "gehne": "jewelry", "gahne": "jewelry",
+            "sona": "gold", "sone": "gold", "chandi": "silver", "qarz": "loan", "udhaar": "loan", "udhar": "loan", "karza": "loan", "kharch": "expense", "kharcha": "expense", "akhrajaat": "expense", "kamai": "income",
+            "tankhwah": "salary", "tankhwa": "salary", "tankhah": "salary", "bachat": "saving", "savings": "saving", "umra": "umrah", "shares": "share", "stocks": "stock", "funds": "fund", "masjid": "mosque", "mosques": "mosque",
+            "gareeb": "poor", "ghareeb": "poor", "faqeer": "poor", "rishtedar": "relative", "relatives": "relative", "rishtedaron": "relative", "aulad": "children", "bachon": "children", "bacchon": "children",
+            "biwi": "wife", "shohar": "husband", "interest": "riba", "sood": "riba", "sud": "riba", "mandatory": "farz", "compulsory": "farz", "obligatory": "farz", "obligation": "farz", "wajib": "farz", "fard": "farz", "reason": "importance", "purpose": "importance", "significance": "importance", "benefits": "importance", "benefit": "importance", "wisdom": "importance", "faida": "importance", "faide": "importance", "ahmiyat": "importance", "maqsad": "importance", "paying": "pay", "giving": "give", "paid": "pay", "gave": "give", "given": "give", "whom": "who", "rented": "rental", "rent": "rental", "fraudulent": "fraud", "faqir": "poor", "fuqara": "poor", "miskin": "needy", "miskeen": "needy", "masakeen": "needy", "kia": "kya", "kiya": "kya", "hay": "hai", "kheti": "agriculture", "fasal": "crops", "dukaan": "shop", "tijarat": "trade"}
+LIGHT = STOP | GENERIC | RU
+def _stem(w):
+    w = VARIANTS.get(w, w)
+    if w in STOP or w in GENERIC or w in RU or len(w) <= 3: return w
+    return w[:-1] if w.endswith("s") and not w.endswith(("ss", "us", "is")) else w   # crude plural handling
 def norm(t):
     t = re.sub(r"[^a-z0-9/.\s]", " ", t.lower()); t = re.sub(r"(?<!\d)\.|\.(?!\d)", " ", t)
-    return re.sub(r"\s+", " ", t).strip()
-def toks(t): return [w for w in norm(t).split() if w not in STOP]
+    return " ".join(_stem(w) for w in re.sub(r"\s+", " ", t).strip().split())
+def toks(t): return [w for w in norm(t).split() if w not in STOP and w not in GENERIC]
 def _has(kn, qn): return re.search(r"(?<![a-z0-9])" + re.escape(kn) + r"(?![a-z0-9])", qn) is not None
-def score(qn, qt, e):
-    sc = 0.0; hit = set(); qs = set(qt)
+@st.cache_data
+def faq_index():
+    faq = load_faq(); docs, docs2, df, df2, vocab = [], [], {}, {}, set()
+    for e in faq:
+        d = set(toks(e["question"])); vocab |= set(norm(e["question"]).split())
+        for k in e["keywords"]: d |= set(toks(k)); vocab |= set(norm(k).split())
+        d2 = d | set(toks(e["answer"])); vocab |= set(norm(e["answer"]).split())          # d: question+keywords, d2: also the answer text
+        docs.append(d); docs2.append(d2)
+        for t in d: df[t] = df.get(t, 0) + 1
+        for t in d2: df2[t] = df2.get(t, 0) + 1
+    n = max(len(faq), 1); f = lambda c: math.log((n + 1) / (c + 0.5)) + 0.3
+    idf = {t: f(c) for t, c in df.items()}; idf2 = {t: f(c) for t, c in df2.items()}
+    return {"docs": docs, "docs2": docs2, "idf": idf, "idf2": idf2, "unk": max(idf2.values()) if idf2 else 5.0, "vocab": sorted(vocab)}
+def fix_typos(qn):
+    voc = set(faq_index()["vocab"]); out = []
+    for w in qn.split():
+        if len(w) >= 5 and w not in voc and not any(c.isdigit() for c in w):
+            m = difflib.get_close_matches(w, list(voc), n=1, cutoff=0.85); out.append(m[0] if m else w)
+        else: out.append(w)
+    return " ".join(out)
+def score(qn, qt, e, i, idx):
+    D, D2, idf = idx["docs"][i], idx["docs2"][i], idx["idf"]
+    sc = part = 0.0; hit = set(); seen = set(); strong = False; qs = set(qt); qfull = set(qn.split())
     for k in e["keywords"]:
         kn = norm(k)
         if not kn: continue
-        if _has(kn, qn): sc += 3.0 if " " in kn else 2.2; hit |= set(kn.split())
+        kf = frozenset(t for t in kn.split() if t not in STOP)
+        if kf in seen: continue                                      # near-duplicate keywords count once
+        if _has(kn, qn):
+            seen.add(kf); sc += 3.0 if " " in kn else 2.2; hit |= set(kn.split()); strong = strong or (" " in kn)
+        elif len(kf) > 1 and kf <= qfull and (kf - LIGHT): seen.add(kf); sc += 2.6; hit |= kf; strong = True   # same words, different order
         else:
             kt = set(kn.split()); ov = len(kt & qs)
-            if len(kt) > 1 and ov: sc += 1.2 * ov / len(kt)
-    if qs: sc += 2 * len(hit & qs) / len(qs)          # how much of the question the keywords explain
-    et = set(toks(e["question"]))
-    if et and qs: sc += 3 * len(et & qs) / len(et | qs)
-    return sc + 2 * difflib.SequenceMatcher(None, qn, norm(e["question"])).ratio()
+            if len(kt) > 1 and ov: part += 1.2 * ov / len(kt)
+    sc += min(part, 3.0); cov2 = 0.0; nm = 0
+    if qs:
+        tot = sum(idf.get(t, 1.0) for t in qs)
+        sc += 2 * sum(idf.get(t, 1.0) for t in hit & qs) / tot       # how much of the question the matched keywords explain
+        sc += 3 * sum(idf.get(t, 1.0) for t in qs & D) / tot         # weighted overlap with the entry's question and keywords
+        idf2, unk = idx["idf2"], idx["unk"]; tot2 = sum(idf2.get(t, unk) for t in qs)
+        cov2 = sum(idf2.get(t, unk) for t in qs & D2) / tot2         # share of the question's words found anywhere in this entry (unknown words count heavily)
+        nm = len(qs & D2)
+    fz = difflib.SequenceMatcher(None, qn, norm(e["question"])).ratio()
+    return sc + 2 * fz + 2 * cov2, bool(hit), fz, strong, cov2, nm
+def accepted(x):
+    sc, e, hit, fz, strong, cov2, nm = x
+    if sc < THRESH: return False
+    if strong or fz >= 0.6: return True
+    if hit and cov2 >= 0.7: return True                  # a single keyword is only trusted when the rest of the question fits the entry too
+    return (not hit) and cov2 >= 0.8 and nm >= 2         # no keyword at all: needs a very close match in wording
+def _rank(qn, qt, faq):
+    idx = faq_index(); out = []
+    for i, e in enumerate(faq):
+        sc, hit, fz, strong, cov2, nm = score(qn, qt, e, i, idx); out.append((sc, e, hit, fz, strong, cov2, nm))
+    return sorted(out, key=lambda x: -x[0])
 THRESH = 3.6
 PAGE_OF = {"m_dash": 0, "m_barakah": 0, "m_asset_add": 1, "m_gold_add": 1, "m_tola": 1, "m_asset_fix": 1, "m_house": 1, "m_zakat_calc": 2, "m_rates": 2, "m_formula": 2, "z_nisab": 2, "z_below": 2, "z_remaining": 2, "p_wrong": 2,
            "m_income": 3, "m_503020": 3, "m_goals": 4, "m_goal_monthly": 4, "m_qarz": 5, "m_settle": 5, "z_debts": 5, "z_bc": 5, "m_invest": 6, "m_halalscreen": 6, "m_real": 6, "m_giving": 7, "m_export": 7, "z_paid": 7, "m_fitrana": 8, "m_qurbani": 8,
-           "m_inherit": 9, "m_inherit_limits": 9, "m_rem": 10, "m_remcolors": 10, "m_learn": 11, "m_reports": 12, "m_photo": 13, "m_profile": 13, "gs_sample": 0}
+           "m_inherit": 9, "m_inherit_limits": 9, "m_rem": 10, "m_remcolors": 10, "m_learn": 11, "m_reports": 12, "m_photo": 13, "m_profile": 13, "gs_sample": 0,
+           "z_what": 11, "z_important": 11, "z_receive": 11, "z_whopays": 11, "z_pillars": 11, "z_sadaqah": 7, "z_howpay": 7, "z_business": 1, "z_bankacct": 1, "z_salary": 1, "z_shares": 1, "z_loansgiven": 5, "z_rent": 1, "z_riba": 11}
 def support_text():
     try: return f"You can write to {st.secrets['SUPPORT_EMAIL']}."
     except Exception: return "Please contact the person who shared the app with you."
+def render_answer(e, ur=False):
+    txt = (e["answer_ur"] if ur and e.get("answer_ur") else e["answer"]).replace("{support}", support_text())
+    if e.get("flag") == "scholar" and "scholar" not in txt.lower(): txt += "\n\n*For a final ruling, please confirm with a qualified scholar.*"
+    if e.get("flag") == "invest" and "financial advice" not in txt.lower(): txt += "\n\n*This is not financial advice. Verify before you decide.*"
+    if e.get("links"): txt += "\n\n**Read more:** " + " · ".join(f"[{l[0]}]({l[1]})" for l in e["links"])
+    return txt
 def personal(qn):
     mine = re.search(r"\b(my|mine|meri|mera|mere|apni|current)\b", qn) is not None
     if re.search(r"(next zakat|agli zakat|zakat kab|when.*zakat|zakat.*when)", qn) and (mine or re.search(r"next|agli|kab", qn)):
         nz = next_zakat(); return f"Your next zakat date is **{nz}**, in {(nz - TODAY).days} days. Open 🧮 Zakat for the full breakdown.", 2
-    if mine and "zakat" in qn and re.search(r"(due|kitni|kitna|how much|banti|amount|owe)", qn):
+    own = re.search(r"\b(my|mine|meri|mera|mere|apni)\b( \w+){0,2} zakat\b", qn) or re.search(r"(how much|kitni|kitna) zakat.*(i owe|do i|mujh|mujhe|banti|banegi)", qn) or "zakat kitni banti" in qn
+    if own and re.search(r"(due|owe|kitni|kitna|how much|banti|banegi|amount|total|what is|kya hai|show|tell)", qn):
         if net >= nisab: return f"Based on your records, your zakat due is **{fmt(due)}** (2.5% of net wealth {fmt(net)}). You have recorded {fmt(paid())} as paid, so **{fmt(max(0, due - paid()))}** remains. Check that your gold and silver rates are current. For a final ruling, please confirm with a qualified scholar.", 2
         return f"Your net wealth {fmt(net)} is below the nisab {fmt(nisab)}, so no zakat is due based on your records. For a final ruling, please confirm with a qualified scholar.", 2
     if mine and re.search(r"(net worth|net wealth|total wealth|total assets)", qn): return f"Your net worth is **{fmt(net)}** (assets and loans owed to you {fmt(pos)}, minus debts {fmt(debt)}).", 0
@@ -431,30 +494,52 @@ def personal(qn):
     return None
 def _clean_log(t):
     t = re.sub(r"\S+@\S+", "", t.lower()); t = re.sub(r"\d+", "#", t); return re.sub(r"\s+", " ", t).strip()[:120]
+AI_SYSTEM = ("You are the help assistant inside Zakhira, a halal personal-finance and zakat app. Answer only questions about zakat, Islamic personal finance, "
+             "inheritance basics and how to use the app. Use the reference FAQ entries as your main source. Be accurate, simple and under 120 words. "
+             "Never issue a fatwa or religious ruling: say that scholars may differ and that the user should confirm with a qualified scholar. "
+             "Never invent app features, links or quotations. If the question is outside this scope, say so politely. Do not ask for personal data.")
+def ai_fallback(raw, ranked):
+    """Optional: used only when ANTHROPIC_API_KEY is stored in Streamlit Secrets. Sends only the question and FAQ text, never user data."""
+    try: key = st.secrets["ANTHROPIC_API_KEY"]
+    except Exception: return None
+    n = st.session_state.get("ai_used", 0)
+    if n >= 15: return None                                  # per-session limit
+    ctx = "\n\n".join(f"Q: {x[1]['question']}\nA: {x[1]['answer']}" for x in ranked[:6])
+    body = json.dumps({"model": "claude-haiku-5-5", "max_tokens": 400, "system": AI_SYSTEM,
+                       "messages": [{"role": "user", "content": f"Reference FAQ entries:\n{ctx}\n\nUser question: {raw[:300]}"}]}).encode()
+    req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r: data = json.load(r)
+        txt = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text").strip()
+    except Exception: return None
+    if not txt: return None
+    st.session_state["ai_used"] = n + 1
+    return txt + "\n\n*AI-generated answer: it may be less reliable than the verified answers. For a final ruling, please confirm with a qualified scholar.*"
 def reply(q):
-    raw = q.strip(); qn = norm(raw); qt = toks(raw); words = qn.split()
+    raw = q.strip(); qn = fix_typos(norm(raw)); qt = toks(qn); words = qn.split()
     if re.search(r"\d{12,}", re.sub(r"[\s-]", "", raw)):
         return {"text": "Please do not type card, bank account or ID numbers here. Zakhira never needs them.", "id": None, "related": [], "page": None}
     if qn in {"hi", "hello", "hey", "salam", "assalamualaikum", "assalamu alaikum", "asalam o alaikum", "aoa"}:
-        return {"text": "Wa alaikum assalam! Ask me about zakat or how to use any page, or pick a quick question.", "id": None, "related": [], "page": None}
+        return {"text": "Wa alaikum assalam! Ask me about zakat, Islamic finance, inheritance or how to use any page, or pick a quick question.", "id": None, "related": [], "page": None}
     if re.search(r"\b(thanks|thank you|shukriya|jazakallah)\b", qn):
-        return {"text": "You are welcome! Ask me anything else about the app.", "id": None, "related": [], "page": None}
+        return {"text": "You are welcome! Ask me anything else.", "id": None, "related": [], "page": None}
     ur = len(RU & set(words)) >= 2 or bool(RU_STRONG & set(words))
     p = personal(qn)
     if p: return {"text": p[0], "id": None, "related": [], "page": p[1]}
-    faq = load_faq(); ranked = sorted(((score(qn, qt, e), e) for e in faq), key=lambda x: -x[0])
-    if ranked and ranked[0][0] >= THRESH:
-        e = ranked[0][1]; txt = (e["answer_ur"] if ur and e.get("answer_ur") else e["answer"]).replace("{support}", support_text())
-        if e.get("flag") == "scholar" and "scholar" not in txt.lower(): txt += "\n\n*For a final ruling, please confirm with a qualified scholar.*"
-        if e.get("flag") == "invest" and "financial advice" not in txt.lower(): txt += "\n\n*This is not financial advice. Verify before you decide.*"
-        rel = [x[1]["id"] for x in ranked[1:4] if x[0] >= THRESH * 0.55]
-        return {"text": txt, "id": e["id"], "related": rel, "page": PAGE_OF.get(e["id"])}
+    ranked = _rank(qn, qt, load_faq())
+    if ranked and accepted(ranked[0]):
+        e = ranked[0][1]; rel = [x[1]["id"] for x in ranked[1:4] if x[0] >= THRESH * 0.55 and (x[2] or x[5] >= 0.5)]
+        return {"text": render_answer(e, ur), "id": e["id"], "related": rel, "page": e.get("page", PAGE_OF.get(e["id"]))}
     cl = _clean_log(raw)
     if cl:
         un = _jload(UNANS_PATH, {}); un[cl] = un.get(cl, 0) + 1; _jsave(UNANS_PATH, un)
-    near = next((i for k, i in KEYS.items() if k in qn), None)
-    txt = "I am not sure about that yet. Try different words, or pick a quick question below." + (f" The closest page may be **{PAGES[near]}**." if near is not None else "")
-    return {"text": txt, "id": None, "related": [], "page": near}
+    near = next((i for k, i in KEYS.items() if _has(k, qn)), None)
+    sug = [x[1]["id"] for x in ranked[:3] if x[0] >= 2.0]
+    ai_txt = ai_fallback(raw, ranked)
+    if ai_txt: return {"text": ai_txt, "id": None, "related": sug, "page": near, "suggest": True}
+    txt = ("I do not have a verified answer for that. I cover the basics of zakat, Islamic finance, inheritance and how to use Zakhira. For detailed religious questions please ask a qualified scholar. Try different words, or pick a suggestion below."
+           + (f" The closest page may be **{PAGES[near]}**." if near is not None else ""))
+    return {"text": txt, "id": None, "related": sug, "page": near, "suggest": True}
 def _ask(t): st.session_state["pending"] = t
 def _goto(p): st.session_state["page"] = p
 def _vote(i, v):
@@ -466,19 +551,33 @@ def _is_admin():
     except Exception: return False
 def ask():
     st.header("💬 Ask Zakhira")
-    st.caption("Quick answers about zakat and how to use the app. This is general guidance, not a religious ruling.")
+    st.caption("Answers about zakat, Islamic finance, inheritance and this app. This is general guidance, not a religious ruling.")
     chat = st.session_state.setdefault("chat", []); pend = st.session_state.pop("pending", None)
-    faq = {e["id"]: e for e in load_faq()}
-    QUICK = ["How do I calculate my zakat?", "How do I add gold?", "What is nisab?", "How do reminders work?", "How do I record a loan?", "Is my data safe?", "What is my zakat due?", "How do I install the Android app?"]
+    faq_list = load_faq(); faq = {e["id"]: e for e in faq_list}
+    with st.expander("📖 Browse and search all questions"):
+        cats = ["All"] + sorted({e["category"] for e in faq_list}); c1, c2 = st.columns([1, 2])
+        cat = c1.selectbox("Category", cats, key="faqcat"); sq = c2.text_input("Search", key="faqsearch", placeholder="e.g. jewelry, salary, murabaha, fitrana")
+        items = [e for e in faq_list if cat == "All" or e["category"] == cat]
+        if sq.strip():
+            qn2 = fix_typos(norm(sq)); qt2 = toks(qn2); idx = faq_index(); pos = {e["id"]: i for i, e in enumerate(faq_list)}; found = []
+            for e in items:
+                sc, hit = score(qn2, qt2, e, pos[e["id"]], idx)[:2]
+                plain = len(qn2) >= 3 and qn2 in norm(e["question"] + " " + e["answer"] + " " + " ".join(e["keywords"]))
+                if (sc >= 2.5 and hit) or plain: found.append((sc + (2 if plain else 0), e))
+            items = [e for _, e in sorted(found, key=lambda x: -x[0])]
+        st.caption(f"{len(items)} question(s)" + (" - showing the first 25" if len(items) > 25 else ""))
+        for e in items[:25]:
+            st.markdown(f"**{e['question']}**"); st.markdown(render_answer(e)); st.divider()
+    QUICK = ["How do I calculate my zakat?", "Who can receive zakat?", "What is nisab?", "Is zakat due on jewelry?", "How do I record a loan?", "What is my zakat due?", "What is riba?", "How do I install the Android app?"]
     with st.expander("Quick questions", expanded=not chat):
         cols = st.columns(2)
         for i, qq in enumerate(QUICK): cols[i % 2].button(qq, key=f"qq{i}_{len(chat)}", on_click=_ask, args=(qq,))
-    q = st.chat_input("Ask about zakat or how to use the app...") or pend
+    q = st.chat_input("Ask about zakat, Islamic finance or the app...") or pend
     if q:
         chat.append({"role": "user", "content": q}); r = reply(q)
-        chat.append({"role": "assistant", "content": r["text"], "id": r["id"], "related": r["related"], "page": r["page"]})
+        chat.append({"role": "assistant", "content": r["text"], "id": r["id"], "related": r["related"], "page": r["page"], "suggest": r.get("suggest", False)})
     if not chat:
-        with st.chat_message("assistant"): st.markdown("Assalamualaikum! I can explain every page of Zakhira and answer common zakat questions. You can write in English or Roman Urdu.")
+        with st.chat_message("assistant"): st.markdown("Assalamualaikum! I can answer common questions about zakat, Islamic finance and inheritance, and explain every page of Zakhira. You can write in English or Roman Urdu.")
     for m in chat:
         with st.chat_message(m["role"]): st.markdown(m["content"])
     if chat and chat[-1]["role"] == "assistant":
@@ -488,7 +587,7 @@ def ask():
         elif m.get("voted"): c[0].caption("Thanks for the feedback!")
         if m.get("page") is not None: st.button(f"Open {PAGES[m['page']]}", key=f"pg{i}", on_click=_goto, args=(PAGES[m["page"]],))
         for j, rid in enumerate(m.get("related") or []):
-            if rid in faq: st.button("Related: " + faq[rid]["question"], key=f"rel{i}_{j}", on_click=_ask, args=(faq[rid]["question"],))
+            if rid in faq: st.button(("Did you mean: " if m.get("suggest") else "Related: ") + faq[rid]["question"], key=f"rel{i}_{j}", on_click=_ask, args=(faq[rid]["question"],))
     if chat: st.button("Clear chat", key="clr", on_click=lambda: st.session_state.update(chat=[]))
     if _is_admin():
         with st.expander("Admin: top unanswered questions and feedback"):
